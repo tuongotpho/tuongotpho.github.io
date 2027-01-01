@@ -5,13 +5,14 @@
 
 ## 1. 🌟 TỔNG QUAN THƯƠNG HIỆU & DỰ ÁN
 - **Tên thương hiệu:** Tương Ớt Siêu Cay Gia Truyền Hà Nội - Bông Ớt.
-- **Sản phẩm:** 100% ớt tươi nguyên chất, không chất bảo quản, không cà chua, không tỏi.
-  - Chai Siêu Cay 350ml: **30.000₫**
-  - Chai Truyền Thống 500ml: **45.000₫**
+- **Sản phẩm:** CHỈ MỘT LOẠI tương ớt cay nguyên chất (ớt tươi, muối, nước), khác nhau ở dung tích.
+  - Chai 350ml: giá chuẩn 35.000₫, giá giới thiệu đang bán **30.000₫**
+  - Chai 500ml: giá chuẩn 50.000₫, giá giới thiệu đang bán **45.000₫**
+  - Đơn từ **200.000₫** miễn phí giao nội thành Hà Nội
   - Mua Buôn / Quán Phở (Can theo Lít): **60.000₫ / Lít** (Can từ 5L trở lên)
 - **Hotline / Zalo:** 0982.722.036
 - **Địa chỉ Shop:** Số 8, ngõ 135 Núi Trúc, Giảng Võ, Hà Nội.
-- **Link Google Maps:** `https://maps.app.goo.gl/Kgb7iHMjhNCQFnSu9`
+- **Link Google Maps:** `https://maps.app.goo.gl/q2N9qWUT6ELyQcp86`
 
 ---
 

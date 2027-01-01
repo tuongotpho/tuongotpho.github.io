@@ -9,7 +9,6 @@ headingIcon: "fas fa-snowflake"
 breadcrumb: "Cách bảo quản tương ớt"
 date: "2026-06-30"
 readTime: 6
-headerStyle: "background:linear-gradient(135deg,rgba(0,123,255,0.2) 0%, rgba(0,188,212,0.1) 100%);"
 related:
   - slug: "phan-biet-tuong-ot-cong-nghiep-va-thu-cong"
     icon: "fas fa-balance-scale-right"
@@ -20,7 +19,6 @@ related:
   - slug: "cac-loai-ot-lam-tuong-ot"
     icon: "fas fa-pepper-hot"
     title: "Các Loại Ớt Phổ Biến Để Làm Tương Ớt"
-bottomCta: "default"
 card:
   listOrder: 12
   excerpt: "Hướng dẫn chi tiết cách bảo quản tương ớt nguyên chất để giữ nguyên hương vị. Phân biệt tương ớt có và không có chất bảo quản..."
@@ -36,7 +34,7 @@ schema:
 <p>Bạn vừa mua một chai <strong>tương ớt nguyên chất</strong> thơm ngon nhưng không biết cách bảo quản sao
 cho đúng? Đừng lo! Bài viết này sẽ hướng dẫn bạn chi tiết cách giữ cho tương ớt luôn tươi ngon, đậm đà
 hương vị như mới mua.</p>
-<h2><i class="fas fa-question-circle"></i> Tại Sao Việc Bảo Quản Tương Ớt Quan Trọng?</h2>
+<h2>Tại Sao Việc Bảo Quản Tương Ớt Quan Trọng?</h2>
 <p>Tương ớt, đặc biệt là <strong>tương ớt nguyên chất không chất bảo quản</strong> như sản phẩm của
 <em>Tương Ớt Siêu Cay Bông Ớt</em>, được làm từ tự ớt tươi nguyên chất, lên men tự nhiên với muối
 biển. Điều này có nghĩa là nếu không bảo quản đúng cách, tương ớt có thể:</p>
@@ -46,7 +44,7 @@ biển. Điều này có nghĩa là nếu không bảo quản đúng cách, tư�
 <li><strong>Giảm hương vị:</strong> Mất đi vị cay nồng đặc trưng và mùi thơm tự nhiên</li>
 <li><strong>Nhiễm khuẩn:</strong> Vi khuẩn và nấm mốc có thể phát triển nếu bảo quản sai</li>
 </ul>
-<h2><i class="fas fa-thermometer-half"></i> Điều Kiện Bảo Quản Lý Tưởng</h2>
+<h2>Điều Kiện Bảo Quản Lý Tưởng</h2>
 <p>Để tương ớt giữ được chất lượng tốt nhất, bạn cần đảm bảo các điều kiện sau:</p>
 <table class="article-table">
 <thead>
@@ -79,7 +77,7 @@ biển. Điều này có nghĩa là nếu không bảo quản đúng cách, tư�
 </tr>
 </tbody>
 </table>
-<h2><i class="fas fa-list-ol"></i> Hướng Dẫn Bảo Quản Chi Tiết</h2>
+<h2>Hướng Dẫn Bảo Quản Chi Tiết</h2>
 <h3>1. Trước khi mở nắp</h3>
 <p>Tương ớt chưa khui nắp có thể bảo quản ở nhiệt độ phòng, miễn là nơi thoáng mát, khô ráo và tránh ánh
 nắng trực tiếp. Không nên để gần bếp nấu vì nhiệt độ cao sẽ làm giảm chất lượng.</p>
@@ -92,12 +90,12 @@ nắng trực tiếp. Không nên để gần bếp nấu vì nhiệt độ cao 
 <li><strong>Lau sạch miệng chai</strong> sau khi dùng để tránh nấm mốc phát triển ở rìa nắp</li>
 </ul>
 <div class="info-box warning">
-<h4><i class="fas fa-exclamation-triangle"></i> Lưu ý quan trọng</h4>
+<h3>Lưu ý quan trọng</h3>
 <p>Tương ớt nguyên chất <strong>không có chất bảo quản</strong> nên thời hạn sử dụng sau khi mở nắp ngắn
 hơn so với tương ớt công nghiệp. Luôn kiểm tra mùi, màu sắc và kết cấu trước khi sử dụng. Nếu thấy
 có mùi lạ, mốc trắng hoặc mốc xanh trên bề mặt, hãy bỏ đi ngay.</p>
 </div>
-<h2><i class="fas fa-balance-scale"></i> So Sánh: Tương Ớt Thủ Công vs Công Nghiệp</h2>
+<h2>So Sánh: Tương Ớt Thủ Công vs Công Nghiệp</h2>
 <p>Việc bảo quản khác nhau tùy thuộc vào loại tương ớt bạn sử dụng. Hãy cùng xem sự khác biệt giữa <a href="phan-biet-tuong-ot-cong-nghiep-va-thu-cong.html">tương ớt thủ công và công nghiệp</a>:</p>
 <table class="article-table">
 <thead>
@@ -135,7 +133,7 @@ có mùi lạ, mốc trắng hoặc mốc xanh trên bề mặt, hãy bỏ đi n
 </tr>
 </tbody>
 </table>
-<h2><i class="fas fa-lightbulb"></i> Mẹo Kéo Dài Thời Hạn Sử Dụng</h2>
+<h2>Mẹo Kéo Dài Thời Hạn Sử Dụng</h2>
 <ul>
 <li><strong>Thêm một lớp dầu ăn mỏng</strong> lên bề mặt tương ớt sau khi mở nắp. Lớp dầu này tạo ra
 "rào cản" ngăn không khí tiếp xúc trực tiếp, giúp kéo dài hạn sử dụng thêm 1-2 tháng.</li>
@@ -147,11 +145,11 @@ lượng đáng kể. Khi cần dùng, rã đông tự nhiên trong tủ mát.</
 thủy tinh không hấp thụ mùi và dễ vệ sinh hơn.</li>
 </ul>
 <div class="info-box success">
-<h4><i class="fas fa-check-circle"></i> Mẹo hay từ Bông Ớt</h4>
+<h3>Mẹo hay từ Bông Ớt</h3>
 <p>Thêm một chút muối biển lên bề mặt tương ớt trước khi đậy nắp. Muối có tính kháng khuẩn tự nhiên và
 hoàn toàn phù hợp với tương ớt nguyên chất.</p>
 </div>
-<h2><i class="fas fa-exclamation-circle"></i> Dấu Hiệu Tương Ớt Bị Hỏng</h2>
+<h2>Dấu Hiệu Tương Ớt Bị Hỏng</h2>
 <p>Hãy quan sát các dấu hiệu sau để biết tương ớt có còn sử dụng được không:</p>
 <ul>
 <li><strong>Mùi chua lạ:</strong> Khác với mùi chua nhẹ tự nhiên của quá trình lên men, mùi chua gắt cho
@@ -161,7 +159,7 @@ thấy tương ớt đã hỏng</li>
 <li><strong>Phồng nắp:</strong> Nắp chai bị phồng lên do khí gas sinh ra từ vi khuẩn</li>
 <li><strong>Kết cấu lạ:</strong> Bị tách nước nhiều hoặc trở nên nhớt bất thường</li>
 </ul>
-<h2><i class="fas fa-shopping-cart"></i> Lựa Chọn Tương Ớt Chất Lượng</h2>
+<h2>Lựa Chọn Tương Ớt Chất Lượng</h2>
 <p>Nếu muốn giữ đúng vị ớt tươi, hãy chọn tương ớt nguyên chất từ ớt tươi như <em>Tương Ớt Siêu Cay Bông
 Ớt</em>. Sản phẩm của chúng tôi được <a href="cach-lam-tuong-ot-tai-nha.html">làm thủ công</a> từ ớt
 tươi, lên men tự nhiên với muối biển, <strong>KHÔNG tỏi, KHÔNG cà chua, KHÔNG chất bảo quản</strong>.

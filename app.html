@@ -3,16 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Đặt Mua Tương Ớt Phở Bông Ớt - Giao Toàn Quốc</title>
     <meta name="google-site-verification" content="H-1uGYQBFn_CIx4O_Q3IoRNPm06vMAwyE72Rwy6Dzlk">
-    <meta name="description" content="Đặt mua tương ớt phở nguyên chất gia truyền Hà Nội trực tiếp trong 30 giây. Không chất bảo quản, giao hàng hỏa tốc.">
+    <meta name="description" content="Đặt tương ớt phở Bông Ớt: chỉ ớt tươi, muối và nước. Chai 350ml 30.000đ, chai 500ml 45.000đ. Đơn từ 200.000đ miễn phí giao nội thành Hà Nội.">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tuongotsieucay.web.app/app.html">
-    <meta property="og:title" content="Đặt Hàng Nhanh 30s - Tương Ớt Siêu Cay Bông Ớt">
-    <meta property="og:description" content="Đặt mua tương ớt phở nguyên chất gia truyền Hà Nội trực tiếp trong 30 giây. Không chất bảo quản, giao hàng hỏa tốc.">
+    <meta property="og:title" content="Đặt tương ớt phở Bông Ớt">
+    <meta property="og:description" content="Đặt tương ớt phở Bông Ớt: chỉ ớt tươi, muối và nước. Chai 350ml 30.000đ, chai 500ml 45.000đ. Đơn từ 200.000đ miễn phí giao nội thành Hà Nội.">
     <meta property="og:image" content="https://tuongotsieucay.web.app/images/og-image-tosc.jpeg">
     <meta property="og:image:secure_url" content="https://tuongotsieucay.web.app/images/og-image-tosc.jpeg">
     <meta property="og:image:type" content="image/jpeg">
@@ -22,514 +22,94 @@
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Đặt Hàng Nhanh 30s - Tương Ớt Siêu Cay Bông Ớt">
-    <meta name="twitter:description" content="Đặt mua tương ớt phở nguyên chất gia truyền Hà Nội trực tiếp trong 30 giây.">
+    <meta name="twitter:title" content="Đặt tương ớt phở Bông Ớt">
+    <meta name="twitter:description" content="Chỉ ớt tươi, muối và nước. Nhận hàng rồi mới trả tiền.">
     <meta name="twitter:image" content="https://tuongotsieucay.web.app/images/og-image-tosc.jpeg">
 
-    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/5495/5495490.png" type="image/png">
+    <link rel="icon" href="images/web/logo-192.png" type="image/png">
 
     <!-- Telegram WebApp SDK -->
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
 
     <!-- Google Fonts & FontAwesome -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 
     <style>
         :root {
-            --bg-color: var(--tg-theme-bg-color, #f8f9fa);
-            --text-color: var(--tg-theme-text-color, #222222);
-            --card-bg: var(--tg-theme-secondary-bg-color, #ffffff);
-            --hint-color: var(--tg-theme-hint-color, #777777);
-            --link-color: var(--tg-theme-link-color, #ff4500);
-            --button-color: var(--tg-theme-button-color, #8b0000);
+            --bg-color: var(--tg-theme-secondary-bg-color, #f1f4f3);
+            --text-color: var(--tg-theme-text-color, #1d1b1a);
+            --card-bg: var(--tg-theme-bg-color, #ffffff);
+            --hint-color: var(--tg-theme-hint-color, #55524f);
+            --nhan: var(--tg-theme-link-color, #b0170e);
+            --button-color: var(--tg-theme-button-color, #b0170e);
             --button-text-color: var(--tg-theme-button-text-color, #ffffff);
-            --primary: #8b0000;
-            --primary-light: #ff4500;
-            --accent: #ffe135;
+            --vien: rgba(128, 128, 128, 0.35);
+            --chu-lon: 'Barlow Condensed', 'Arial Narrow', sans-serif;
         }
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+        body { font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif; font-size: 1rem; line-height: 1.55; background: var(--bg-color); color: var(--text-color); max-width: 600px; margin: 0 auto; padding: 0 0 112px; }
+        p { text-wrap: pretty; }
+        button, input, textarea { font: inherit; }
+        a { color: var(--nhan); text-underline-offset: 3px; }
+        s { color: var(--hint-color); }
+        :focus-visible { outline: 3px solid #1f4690; outline-offset: 2px; }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
-            -webkit-tap-highlight-color: transparent;
-        }
+        .app-top-nav { display: flex; justify-content: space-between; gap: 16px; padding: 4px 16px; }
+        .app-top-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+        .app-header { padding: 16px 16px 24px; }
+        .app-title { font: 600 2.5rem/1.1 var(--chu-lon); }
+        .app-subtitle { margin-top: 8px; color: var(--hint-color); }
 
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            padding: 12px 12px 90px 12px;
-            max-width: 550px;
-            margin: 0 auto;
-        }
+        .khoi { background: var(--card-bg); padding: 24px 16px; margin-bottom: 12px; }
+        .section-label { font: 600 1.625rem/1.2 var(--chu-lon); margin-bottom: 8px; }
 
-        /* Top Nav Bar / Home Button */
-        .app-top-nav {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            margin-bottom: 12px;
-        }
+        .product-card { display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--vien); }
+        .product-info { flex: 1; }
+        .product-name { font-weight: 600; }
+        .product-desc { font-size: 0.875rem; color: var(--hint-color); }
+        .product-price strong { color: var(--nhan); font-size: 1.125rem; }
+        .counter-group { display: flex; align-items: center; gap: 4px; }
+        .btn-counter { width: 44px; height: 44px; border-radius: 6px; border: 1px solid var(--hint-color); background: transparent; color: var(--text-color); font-size: 1.25rem; cursor: pointer; }
+        .btn-counter:active { background: var(--vien); }
+        .counter-value { min-width: 36px; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
 
-        .nav-btn-home, .nav-btn-gallery, .nav-btn-call {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 8px 14px;
-            border-radius: 12px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-decoration: none;
-            transition: all 0.2s ease;
-        }
+        .summary-card { padding-top: 16px; }
+        .summary-row { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 4px; color: var(--hint-color); font-variant-numeric: tabular-nums; }
+        .summary-row.total-row { margin-top: 12px; font-weight: 600; font-size: 1.125rem; color: var(--text-color); }
+        .total-amount { color: var(--nhan); }
+        .ship-note { margin-top: 8px; font-size: 0.9375rem; }
 
-        .nav-btn-home {
-            background: rgba(139, 0, 0, 0.08);
-            color: #8b0000;
-            border: 1px solid rgba(139, 0, 0, 0.25);
-        }
+        .form-group { margin-bottom: 16px; }
+        .form-group:last-of-type { margin-bottom: 0; }
+        .form-label { display: block; font-weight: 600; margin-bottom: 6px; }
+        .form-input { width: 100%; min-height: 48px; padding: 10px 12px; border-radius: 6px; border: 1px solid var(--hint-color); background: var(--card-bg); color: var(--text-color); }
+        .form-input::placeholder { color: var(--hint-color); opacity: 1; }
+        textarea.form-input { resize: vertical; min-height: 84px; }
 
-        .nav-btn-home:hover {
-            background: #8b0000;
-            color: #ffffff;
-            transform: translateY(-1px);
-        }
+        #mapCard iframe { display: block; width: 100%; height: 220px; border: 0; margin: 12px 0; }
 
-        .nav-btn-call {
-            background: #e6fcf5;
-            color: #0ca678;
-            border: 1px solid rgba(12, 166, 120, 0.25);
-            margin-left: auto;
-        }
+        /* Thanh dat hang co dinh khi mo tren trinh duyet thuong */
+        .bottom-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 1000; background: var(--card-bg); border-top: 1px solid var(--vien); display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px max(16px, calc((100vw - 568px) / 2)); }
+        .bottom-total-text { font-size: 0.875rem; color: var(--hint-color); }
+        .bottom-total-price { font-weight: 600; font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+        .btn-submit-order { min-height: 48px; padding: 8px 28px; border: 0; border-radius: 6px; background: var(--button-color); color: var(--button-text-color); font-weight: 600; cursor: pointer; }
+        .btn-submit-order:disabled { opacity: 0.5; cursor: not-allowed; }
 
-        .nav-btn-call:hover {
-            background: #0ca678;
-            color: #ffffff;
-        }
-
-        /* App Header */
-
-        .app-header {
-            text-align: center;
-            padding: 16px 12px;
-            background: linear-gradient(135deg, #8b0000, #dc143c);
-            border-radius: 18px;
-            color: white;
-            margin-bottom: 16px;
-            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.2);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .app-header::after {
-            content: '🌶';
-            position: absolute;
-            right: -10px;
-            bottom: -15px;
-            font-size: 5rem;
-            opacity: 0.15;
-            pointer-events: none;
-        }
-
-        .app-title {
-            font-size: 1.4rem;
-            font-weight: 900;
-            letter-spacing: 0.5px;
-            margin-bottom: 4px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-        }
-
-        .app-subtitle {
-            font-size: 0.85rem;
-            opacity: 0.9;
-        }
-
-        .badge-live {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.2);
-            padding: 3px 10px;
-            border-radius: 20px;
-            font-size: 0.75rem;
-            margin-top: 6px;
-            font-weight: 500;
-        }
-
-        /* Section Title */
-        .section-label {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: var(--text-color);
-            margin: 16px 4px 10px 4px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        /* Product Cards */
-        .product-list {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        .product-card {
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 14px;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-            border: 1px solid rgba(0, 0, 0, 0.06);
-            transition: all 0.2s ease;
-        }
-
-        .product-card:active {
-            transform: scale(0.99);
-        }
-
-        .product-icon {
-            width: 54px;
-            height: 54px;
-            border-radius: 14px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.6rem;
-            flex-shrink: 0;
-        }
-
-        .icon-red {
-            background: #ffebe8;
-            color: #dc143c;
-        }
-
-        .icon-green {
-            background: #e8f8ed;
-            color: #2e7d32;
-        }
-
-        .icon-orange {
-            background: #fff4e5;
-            color: #ed6c02;
-        }
-
-        .product-info {
-            flex: 1;
-        }
-
-        .product-name {
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--text-color);
-            margin-bottom: 2px;
-        }
-
-        .product-desc {
-            font-size: 0.78rem;
-            color: var(--hint-color);
-            margin-bottom: 6px;
-            line-height: 1.3;
-        }
-
-        .product-price {
-            font-size: 0.95rem;
-            font-weight: 700;
-            color: #d32f2f;
-        }
-
-        .price-note {
-            font-size: 0.72rem;
-            color: var(--hint-color);
-            font-weight: normal;
-        }
-
-        /* Quantity Counter */
-        .counter-group {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(0, 0, 0, 0.04);
-            padding: 4px;
-            border-radius: 12px;
-        }
-
-        .btn-counter {
-            width: 32px;
-            height: 32px;
-            border-radius: 8px;
-            border: none;
-            background: #ffffff;
-            color: #8b0000;
-            font-size: 1.1rem;
-            font-weight: 700;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
-            transition: all 0.15s ease;
-        }
-
-        .btn-counter:active {
-            transform: scale(0.9);
-            background: #f0f0f0;
-        }
-
-        .counter-value {
-            font-size: 0.95rem;
-            font-weight: 700;
-            min-width: 24px;
-            text-align: center;
-            color: var(--text-color);
-        }
-
-        /* Order Summary Box */
-        .summary-card {
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 16px;
-            margin-top: 18px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-            border: 1px solid rgba(0, 0, 0, 0.06);
-        }
-
-        .summary-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.9rem;
-            margin-bottom: 8px;
-            color: var(--hint-color);
-        }
-
-        .summary-row.total-row {
-            margin-top: 10px;
-            padding-top: 10px;
-            border-top: 1px dashed rgba(0, 0, 0, 0.1);
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: var(--text-color);
-        }
-
-        .total-amount {
-            color: #d32f2f;
-        }
-
-        /* Form Inputs */
-        .form-card {
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 16px;
-            margin-top: 16px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-            border: 1px solid rgba(0, 0, 0, 0.06);
-        }
-
-        .form-group {
-            margin-bottom: 12px;
-        }
-
-        .form-group:last-child {
-            margin-bottom: 0;
-        }
-
-        .form-label {
-            display: block;
-            font-size: 0.82rem;
-            font-weight: 600;
-            margin-bottom: 6px;
-            color: var(--text-color);
-        }
-
-        .form-input {
-            width: 100%;
-            padding: 11px 14px;
-            border-radius: 10px;
-            border: 1px solid rgba(0, 0, 0, 0.12);
-            background: var(--bg-color);
-            color: var(--text-color);
-            font-size: 0.95rem;
-            outline: none;
-            transition: border-color 0.2s ease;
-        }
-
-        .form-input:focus {
-            border-color: #8b0000;
-        }
-
-        textarea.form-input {
-            resize: none;
-            min-height: 60px;
-        }
-
-        /* Fallback Sticky Bottom Bar (khi mở trên trình duyệt thường) */
-        .bottom-bar {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: var(--card-bg);
-            padding: 12px 16px;
-            box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.08);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            z-index: 1000;
-        }
-
-        .bottom-total-text {
-            font-size: 0.75rem;
-            color: var(--hint-color);
-        }
-
-        .bottom-total-price {
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: #d32f2f;
-        }
-
-        .btn-submit-order {
-            background: linear-gradient(135deg, #8b0000, #e63946);
-            color: #ffffff;
-            border: none;
-            padding: 12px 24px;
-            border-radius: 12px;
-            font-size: 1rem;
-            font-weight: 700;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            box-shadow: 0 4px 12px rgba(139, 0, 0, 0.3);
-            transition: all 0.2s ease;
-        }
-
-        .btn-submit-order:active {
-            transform: scale(0.97);
-        }
-
-        .btn-submit-order:disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-        }
-
-        /* Hotline quick dial */
-        .quick-contact {
-            text-align: center;
-            margin-top: 14px;
-            font-size: 0.8rem;
-            color: var(--hint-color);
-        }
-
-        .quick-contact a {
-            color: #8b0000;
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        /* Nut gui don trong form: an di nhung van nam trong DOM de phim Enter
-           van submit duoc. Khong dung display:none/hidden vi mot so trinh duyet
-           bo qua nut submit bi an hoan toan khi bam Enter. */
-        .btn-submit-an {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0 0 0 0);
-            white-space: nowrap;
-            border: 0;
-        }
+        /* Nut gui don trong form: an di nhung van nam trong DOM de phim Enter van submit duoc.
+           Khong dung display:none/hidden vi mot so trinh duyet bo qua nut submit bi an hoan toan khi bam Enter. */
+        .btn-submit-an { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
         /* Modal thong bao - thay cho alert() cua trinh duyet */
-        .modal-backdrop {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.55);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            z-index: 9999;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.2s ease;
-        }
-
-        .modal-backdrop.open {
-            opacity: 1;
-            pointer-events: auto;
-        }
-
-        .modal-box {
-            background: var(--card-bg);
-            border-radius: 18px;
-            padding: 24px 20px 20px;
-            width: 100%;
-            max-width: 340px;
-            text-align: center;
-            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
-            transform: translateY(16px) scale(0.97);
-            transition: transform 0.2s ease;
-        }
-
-        .modal-backdrop.open .modal-box {
-            transform: translateY(0) scale(1);
-        }
-
-        .modal-icon {
-            font-size: 2.6rem;
-            line-height: 1;
-            margin-bottom: 12px;
-        }
-
-        .modal-title {
-            font-size: 1.15rem;
-            font-weight: 800;
-            color: var(--text-color);
-            margin-bottom: 8px;
-        }
-
-        .modal-message {
-            font-size: 0.95rem;
-            line-height: 1.55;
-            color: var(--hint-color);
-            white-space: pre-line;
-            margin-bottom: 20px;
-        }
-
-        .modal-actions {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .modal-btn {
-            width: 100%;
-            justify-content: center;
-            padding: 13px;
-            font-size: 1rem;
-        }
-
-        .modal-btn-phu {
-            background: transparent;
-            color: #8b0000;
-            border: 2px solid rgba(139, 0, 0, 0.25);
-            box-shadow: none;
-            font-weight: 700;
-            border-radius: 12px;
-            padding: 11px;
-            cursor: pointer;
-            font-size: 0.95rem;
-        }
+        .modal-backdrop { position: fixed; inset: 0; z-index: 9999; background: rgba(0, 0, 0, 0.6); display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; pointer-events: none; visibility: hidden; transition: opacity 0.15s ease-out; }
+        .modal-backdrop.open { opacity: 1; pointer-events: auto; visibility: visible; }
+        .modal-box { background: var(--card-bg); border-radius: 8px; padding: 24px; width: 100%; max-width: 380px; }
+        .modal-title { font: 600 1.625rem/1.2 var(--chu-lon); margin-bottom: 8px; }
+        .modal-message { white-space: pre-line; margin-bottom: 20px; }
+        .modal-actions { display: flex; flex-direction: column; gap: 8px; }
+        .modal-btn-phu { min-height: 48px; border-radius: 6px; border: 1px solid var(--hint-color); background: transparent; color: var(--text-color); font-weight: 600; cursor: pointer; }
+        @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     </style>
 
     <!-- Google Analytics 4 -->
@@ -543,186 +123,121 @@
 </head>
 
 <body>
-    <!-- Top Action Bar (Nút Home Về Trang Chủ) -->
-    <div class="app-top-nav">
-        <a href="index.html" class="nav-btn-home" title="Về Trang Chủ">
-            <i class="fas fa-arrow-left"></i> <i class="fas fa-home"></i> Trang Chủ
-        </a>
-        <a href="tel:0982722036" class="nav-btn-call" title="Gọi Hotline Đặt Hàng">
-            <i class="fas fa-phone"></i> Hotline: 0982.722.036
-        </a>
-    </div>
+    <nav class="app-top-nav" aria-label="Điều hướng">
+        <a href="index.html">Về trang chủ</a>
+        <a href="tel:0982722036">Gọi 0982.722.036</a>
+    </nav>
 
-    <!-- App Header -->
-    <div class="app-header">
-        <div class="app-title">
-            <i class="fas fa-pepper-hot"></i> Tương Ớt Bông Ớt
-        </div>
-        <div class="app-subtitle">Ớt Tươi Nguyên Chất • Gia Truyền Hà Nội</div>
-        <span class="badge-live"><i class="fas fa-bolt"></i> Đặt Hàng Trực Tiếp Telegram</span>
-    </div>
+    <header class="app-header">
+        <h1 class="app-title">Đặt tương ớt Bông Ớt</h1>
+        <p class="app-subtitle">Ớt tươi, muối và nước. Nhận hàng rồi mới trả tiền.</p>
+    </header>
 
-    <!-- 1. Chọn Sản Phẩm -->
-    <div class="section-label">
-        <span>🌶 Chọn Sản Phẩm</span>
-        <span style="font-size: 0.75rem; color: var(--hint-color);">Chọn số lượng cần mua</span>
-    </div>
-
-    <div class="product-list">
-        <!-- Sản phẩm 1: Chai 350ml -->
+    <!-- 1. Chon so luong -->
+    <section class="khoi">
+        <h2 class="section-label">Chọn số lượng</h2>
         <div class="product-card">
-            <div class="product-icon icon-red">
-                <i class="fas fa-pepper-hot"></i>
-            </div>
             <div class="product-info">
-                <div class="product-name">Chai Siêu Cay 350ml</div>
-                <div class="product-desc">Độ cay cực mạnh, chuẩn vị phở Bắc</div>
-                <div class="product-price">30.000₫ <span class="price-note">/ chai</span></div>
+                <div class="product-name">Chai 350ml</div>
+                <div class="product-price"><s>35.000₫</s> <strong>30.000₫</strong></div>
             </div>
             <div class="counter-group">
-                <button type="button" class="btn-counter" onclick="changeQty('p350', -1)">−</button>
-                <span class="counter-value" id="qty_p350">0</span>
-                <button type="button" class="btn-counter" onclick="changeQty('p350', 1)">+</button>
+                <button type="button" class="btn-counter" aria-label="Bớt Chai 350ml" onclick="changeQty('p350', -1)">−</button>
+                <span class="counter-value" id="qty_p350" aria-live="polite">0</span>
+                <button type="button" class="btn-counter" aria-label="Thêm Chai 350ml" onclick="changeQty('p350', 1)">+</button>
             </div>
         </div>
-
-        <!-- Sản phẩm 2: Chai 500ml -->
         <div class="product-card">
-            <div class="product-icon icon-green">
-                <i class="fas fa-pepper-hot"></i>
-            </div>
             <div class="product-info">
-                <div class="product-name">Chai Truyền Thống 500ml</div>
-                <div class="product-desc">Cay vừa phải, thơm nồng đậm vị</div>
-                <div class="product-price">45.000₫ <span class="price-note">/ chai</span></div>
+                <div class="product-name">Chai 500ml</div>
+                <div class="product-price"><s>50.000₫</s> <strong>45.000₫</strong></div>
             </div>
             <div class="counter-group">
-                <button type="button" class="btn-counter" onclick="changeQty('p500', -1)">−</button>
-                <span class="counter-value" id="qty_p500">0</span>
-                <button type="button" class="btn-counter" onclick="changeQty('p500', 1)">+</button>
+                <button type="button" class="btn-counter" aria-label="Bớt Chai 500ml" onclick="changeQty('p500', -1)">−</button>
+                <span class="counter-value" id="qty_p500" aria-live="polite">0</span>
+                <button type="button" class="btn-counter" aria-label="Thêm Chai 500ml" onclick="changeQty('p500', 1)">+</button>
             </div>
         </div>
-
-        <!-- Sản phẩm 3: Mua Buôn / Quán Phở (Theo Lít) -->
         <div class="product-card">
-            <div class="product-icon icon-orange">
-                <i class="fas fa-pepper-hot"></i>
-            </div>
             <div class="product-info">
-                <div class="product-name">Mua Buôn / Quán Phở</div>
-                <div class="product-desc">Can từ 5 Lít trở lên cho nhà hàng, quán ăn</div>
-                <div class="product-price">60.000₫ <span class="price-note">/ Lít (Can từ 5L)</span></div>
+                <div class="product-name">Can cho quán ăn</div>
+                <div class="product-desc">Từ 5 lít, mỗi lần thêm 5 lít</div>
+                <div class="product-price"><strong>60.000₫</strong> một lít</div>
             </div>
             <div class="counter-group">
-                <button type="button" class="btn-counter" onclick="changeQty('pBulk', -5)">−</button>
-                <span class="counter-value" id="qty_pBulk" style="min-width: 38px;">0L</span>
-                <button type="button" class="btn-counter" onclick="changeQty('pBulk', 5)">+</button>
+                <button type="button" class="btn-counter" aria-label="Bớt Can cho quán ăn" onclick="changeQty('pBulk', -5)">−</button>
+                <span class="counter-value" id="qty_pBulk" aria-live="polite">0L</span>
+                <button type="button" class="btn-counter" aria-label="Thêm Can cho quán ăn" onclick="changeQty('pBulk', 5)">+</button>
             </div>
         </div>
-    </div>
 
-    <!-- 2. Tóm Tắt Đơn Hàng -->
-    <div class="summary-card" id="summaryCard">
-        <div class="summary-row">
-            <span>Chai 350ml:</span>
-            <span id="sum_p350">0 chai (0₫)</span>
+        <!-- 2. Tom tat don hang -->
+        <div class="summary-card" id="summaryCard">
+            <div class="summary-row"><span>Chai 350ml</span><span id="sum_p350">0 chai (0₫)</span></div>
+            <div class="summary-row"><span>Chai 500ml</span><span id="sum_p500">0 chai (0₫)</span></div>
+            <div class="summary-row"><span>Can cho quán ăn</span><span id="sum_pBulk">0 Lít (0₫)</span></div>
+            <div class="summary-row total-row"><span>Tiền hàng</span><span class="total-amount" id="totalAmount">0₫</span></div>
+            <p class="ship-note" id="shipNote" aria-live="polite"></p>
         </div>
-        <div class="summary-row">
-            <span>Chai 500ml:</span>
-            <span id="sum_p500">0 chai (0₫)</span>
-        </div>
-        <div class="summary-row">
-            <span>Mua Buôn (Lít):</span>
-            <span id="sum_pBulk">0 Lít (0₫)</span>
-        </div>
-        <div class="summary-row total-row">
-            <span>Tạm Tính:</span>
-            <span class="total-amount" id="totalAmount">0₫</span>
-        </div>
-    </div>
+    </section>
 
-    <!-- 3. Form Điền Thông Tin Nhận Hàng -->
-    <div class="section-label">
-        <span>📦 Thông Tin Nhận Hàng</span>
-    </div>
+    <!-- 3. Thong tin nhan hang -->
+    <section class="khoi">
+        <h2 class="section-label">Giao tới đâu</h2>
+        <form id="orderForm" onsubmit="submitOrder(event)">
+            <div class="form-group">
+                <label class="form-label" for="custName">Họ và tên</label>
+                <input type="text" id="custName" class="form-input" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="custPhone">Số điện thoại</label>
+                <input type="tel" id="custPhone" class="form-input" autocomplete="tel" placeholder="Shop gọi số này để xác nhận" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="custAddress">Địa chỉ giao hàng</label>
+                <input type="text" id="custAddress" class="form-input" autocomplete="street-address" placeholder="Số nhà, đường, phường xã, tỉnh thành" required>
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="custNote">Ghi chú (không bắt buộc)</label>
+                <textarea id="custNote" class="form-input" placeholder="Ví dụ: giao giờ hành chính"></textarea>
+            </div>
+            <!-- Nut nay bi an bang CSS: hanh dong dat hang da co o thanh co dinh duoi
+                 cung (tren web) va o MainButton cua Telegram (trong Mini App). Van giu lai
+                 trong DOM de bam Enter trong o nhap van gui duoc don. -->
+            <button type="submit" class="btn-submit-order btn-submit-an" tabindex="-1">Gửi đơn (<span id="formBtnTotal">0₫</span>)</button>
+        </form>
+    </section>
 
-    <form id="orderForm" class="form-card" onsubmit="submitOrder(event)">
-        <div class="form-group">
-            <label class="form-label">Họ và tên *</label>
-            <input type="text" id="custName" class="form-input" placeholder="Nhập họ tên của bạn" required>
-        </div>
-        <div class="form-group">
-            <label class="form-label">Số điện thoại *</label>
-            <input type="tel" id="custPhone" class="form-input" placeholder="Ví dụ: 0982722036" required>
-        </div>
-        <div class="form-group">
-            <label class="form-label">Địa chỉ giao hàng *</label>
-            <input type="text" id="custAddress" class="form-input" placeholder="Số nhà, tên đường, quận/huyện, tỉnh thành" required>
-        </div>
-        <div class="form-group">
-            <label class="form-label">Ghi chú đơn hàng (nếu có)</label>
-            <textarea id="custNote" class="form-input" placeholder="Ví dụ: Giao giờ hành chính, gọi trước khi ship..."></textarea>
-        </div>
-        <!-- Nut nay bi an bang CSS: hanh dong dat hang da co o thanh co dinh duoi
-             cung (tren web) va o MainButton cua Telegram (trong Mini App). De hai
-             nut cung mot viec voi hai ten khac nhau chi lam khach phan van.
-             Van giu lai trong DOM de bam Enter trong o nhap van gui duoc don. -->
-        <button type="submit" class="btn-submit-order btn-submit-an">
-            <i class="fas fa-paper-plane"></i> GỬI ĐƠN HÀNG NGAY (<span id="formBtnTotal">0₫</span>)
-        </button>
-    </form>
-
-    <!-- 4. Bản Đồ & Vị Trí Cửa Hàng -->
-    <div class="section-label" id="mapSection">
-        <span>📍 Vị Trí Cửa Hàng Trực Tiếp</span>
-        <a href="https://maps.app.goo.gl/Kgb7iHMjhNCQFnSu9" target="_blank" style="font-size: 0.8rem; color: #ff4500; text-decoration: none; font-weight: 600;">
-            Mở Bản Đồ <i class="fas fa-external-link-alt"></i>
-        </a>
-    </div>
-
-    <div class="form-card" id="mapCard" style="padding: 12px; overflow: hidden;">
-        <div style="font-size: 0.85rem; font-weight: 600; color: var(--text-color); margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
-            <i class="fas fa-store" style="color: #8b0000;"></i> Số 8 phố 135 Núi Trúc, Giảng Võ, Hà Nội
-        </div>
-        <div style="border-radius: 12px; overflow: hidden; height: 180px; box-shadow: inset 0 0 10px rgba(0,0,0,0.1);">
-            <iframe
+    <!-- 4. Ban do -->
+    <section class="khoi" id="mapCard">
+        <h2 class="section-label" id="mapSection">Hoặc ghé shop</h2>
+        <p>Số 8, ngõ 135 Núi Trúc, Giảng Võ, Hà Nội</p>
+        <iframe title="Bản đồ tới shop, số 8 ngõ 135 Núi Trúc"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d598.272455111829!2d105.82362946624725!3d21.029278464930897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab1c16db8245%3A0x2ece78466781b970!2zVMawxqFuZyDhu5t0IFBo4bufIG5ndXnDqm4gY2jhuqV0IC0gQsO0bmcg4bubdA!5e0!3m2!1svi!2s!4v1786723089445!5m2!1svi!2s"
-                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                allowfullscreen="" loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-        <a href="https://maps.app.goo.gl/Kgb7iHMjhNCQFnSu9" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 10px; padding: 10px; background: rgba(139, 0, 0, 0.08); border-radius: 10px; color: #8b0000; font-size: 0.85rem; font-weight: 700; text-decoration: none;">
-            <i class="fas fa-directions"></i> Chỉ Đường Đến Cửa Hàng (Google Maps)
-        </a>
-    </div>
-
-    <div class="quick-contact">
-        Cần tư vấn gấp? Gọi Hotline: <a href="tel:0982722036">0982.722.036</a>
-    </div>
+        <a href="https://maps.app.goo.gl/q2N9qWUT6ELyQcp86" target="_blank" rel="noopener">Chỉ đường bằng Google Maps</a>
+    </section>
 
     <!-- Modal thông báo (thay cho alert của trình duyệt) -->
     <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-box">
-            <div class="modal-icon" id="modalIcon">⚠️</div>
             <div class="modal-title" id="modalTitle">Thông báo</div>
             <div class="modal-message" id="modalMessage"></div>
             <div class="modal-actions">
                 <button type="button" class="btn-submit-order modal-btn" id="modalOk">Đã hiểu</button>
-                <button type="button" class="modal-btn-phu" id="modalGoi" style="display: none;">
-                    📞 Gọi hotline 0982.722.036
-                </button>
+                <button type="button" class="modal-btn-phu" id="modalGoi" style="display: none;">Gọi 0982.722.036</button>
             </div>
         </div>
     </div>
 
-    <!-- Bottom Action Bar (Dùng khi xem trên Web hoặc Fallback) -->
+    <!-- Thanh dat hang (khi xem tren web) -->
     <div class="bottom-bar" id="fallbackBottomBar">
         <div>
-            <div class="bottom-total-text">Tổng tiền thanh toán</div>
+            <div class="bottom-total-text">Tiền hàng</div>
             <div class="bottom-total-price" id="bottomTotal">0₫</div>
         </div>
-        <button type="button" class="btn-submit-order" onclick="triggerSubmit()">
-            <i class="fas fa-paper-plane"></i> Gửi Đơn Ngay
-        </button>
+        <button type="button" class="btn-submit-order" onclick="triggerSubmit()">Gửi đơn</button>
     </div>
 
     <script>
@@ -771,6 +286,8 @@
             pBulk: 60000 // Giá sỉ 60.000đ/Lít
         };
 
+        const FREESHIP_TU = 200000; // đơn từ 200.000đ miễn phí giao nội thành Hà Nội
+
         document.addEventListener('DOMContentLoaded', function () {
             if (tg) {
                 try {
@@ -794,6 +311,10 @@
                     console.warn('Telegram init error:', e);
                 }
             }
+
+            // Bam "Dat" o trang chu thi da chon san mot chai (hoac mot can 5 lit)
+            const sp = new URLSearchParams(location.search).get('sp');
+            if (sp && Object.hasOwn(cartData, sp)) changeQty(sp, sp === 'pBulk' ? 5 : 1);
 
             updateCalculation();
         });
@@ -847,6 +368,13 @@
                 document.getElementById('formBtnTotal').textContent = formattedTotal;
             }
 
+            // Báo miễn phí giao hàng
+            document.getElementById('shipNote').textContent = totalMoney >= FREESHIP_TU
+                ? 'Đơn này được miễn phí giao trong nội thành Hà Nội. Nơi khác, shop báo phí khi gọi xác nhận.'
+                : totalMoney > 0
+                    ? `Mua thêm ${(FREESHIP_TU - totalMoney).toLocaleString('vi-VN')}₫ để được miễn phí giao trong nội thành Hà Nội.`
+                    : 'Đơn từ 200.000₫ miễn phí giao trong nội thành Hà Nội.';
+
             // Kiểm tra xem có đang thực sự chạy bên trong ứng dụng Telegram hay không
             const isInsideTelegram = !!(tg && tg.initData && tg.initData.length > 0);
 
@@ -882,7 +410,7 @@
                     }
                     btn.disabled = busy;
                     btn.innerHTML = busy
-                        ? '<i class="fas fa-spinner fa-spin"></i> Đang gửi đơn hàng...'
+                        ? 'Đang gửi đơn...'
                         : btn.dataset.originalHtml;
                 });
         }
@@ -892,9 +420,8 @@
         // chuan giao dien cua nen tang, va no khoa duoc ca MainButton.
         let modalDangMo = null;
 
-        function showModal({ icon, title, message, hienNutGoi }, onClose) {
+        function showModal({ title, message, hienNutGoi }, onClose) {
             const backdrop = document.getElementById('appModal');
-            document.getElementById('modalIcon').textContent = icon || 'ℹ️';
             document.getElementById('modalTitle').textContent = title || 'Thông báo';
             document.getElementById('modalMessage').textContent = message || '';
             document.getElementById('modalGoi').style.display = hienNutGoi ? 'block' : 'none';
@@ -952,7 +479,7 @@
                 } catch (err) { /* rơi xuống modal */ }
             }
 
-            showModal({ icon: '⚠️', title: 'Cần kiểm tra lại', message, hienNutGoi: false }, dua);
+            showModal({ title: 'Cần kiểm tra lại', message, hienNutGoi: false }, dua);
         }
 
         function notifyCustomer(message, closeAppAfter, kieu) {
@@ -965,9 +492,9 @@
             }
 
             const mau = {
-                loi: { icon: '⚠️', title: 'Cần kiểm tra lại', hienNutGoi: false },
-                hong: { icon: '❌', title: 'Không gửi được đơn', hienNutGoi: true },
-                xong: { icon: '🎉', title: 'Đặt hàng thành công', hienNutGoi: false }
+                loi: { title: 'Cần kiểm tra lại', hienNutGoi: false },
+                hong: { title: 'Không gửi được đơn', hienNutGoi: true },
+                xong: { title: 'Đặt hàng thành công', hienNutGoi: false }
             }[kieu || 'loi'];
 
             showModal({ ...mau, message });
@@ -1083,20 +610,19 @@
             clientOrderKey = newClientOrderKey();
 
             let msg = '';
-            if (data.orderId) msg += `📋 Mã đơn hàng: ${data.orderId}\n`;
-            if (data.totalText) msg += `💰 Tổng tiền hàng: ${data.totalText}\n`;
+            if (data.orderId) msg += `Mã đơn hàng: ${data.orderId}\n`;
+            if (data.totalText) msg += `Tổng tiền hàng: ${data.totalText}\n`;
             msg += `\nCảm ơn ${name}! Chúng tôi sẽ gọi xác nhận và giao tới:\n${address}\n\n`;
             msg += data.message || '';
 
             if (isRealTelegram) {
                 // Trong Telegram: dung popup native, dong xong thi dong luon Mini App
                 const heading = data.duplicated
-                    ? '✅ Đơn này đã được ghi nhận rồi!\n\n'
-                    : '🎉 Đặt hàng thành công!\n\n';
+                    ? 'Đơn này đã được ghi nhận rồi!\n\n'
+                    : 'Đặt hàng thành công!\n\n';
                 notifyCustomer(heading + msg, true, 'xong');
             } else {
                 showModal({
-                    icon: data.duplicated ? '✅' : '🎉',
                     title: data.duplicated ? 'Đơn đã được ghi nhận' : 'Đặt hàng thành công',
                     message: msg,
                     hienNutGoi: false

@@ -4,6 +4,7 @@
       "source": "functions",
       "codebase": "default",
       "ignore": [
+        "tiktok/**",
         "node_modules",
         ".git",
         "firebase-debug.log",

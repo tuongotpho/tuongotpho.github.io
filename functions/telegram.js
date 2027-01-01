@@ -1,7 +1,8 @@
 const crypto = require('crypto');
 const { formatVnd } = require('./catalog');
 
-const SHOP_MAP_URL = 'https://maps.app.goo.gl/Kgb7iHMjhNCQFnSu9';
+const SHOP_MAP_URL = 'https://maps.app.goo.gl/q2N9qWUT6ELyQcp86';
+const FREESHIP_TU = 200000; // khop voi app.html
 
 function escapeHtml(text) {
     if (text === null || text === undefined) return '';
@@ -88,7 +89,9 @@ function buildOwnerMessage(order) {
         `📝 <b>Ghi chú:</b> ${escapeHtml(order.customer.note || 'Không có')}\n\n` +
         `📦 <b>Chi tiết:</b>\n${itemLines}\n\n` +
         `💰 <b>TỔNG TIỀN HÀNG:</b> <b>${formatVnd(order.subtotal)}</b>\n` +
-        `🚚 <i>Phí ship báo sau khi chốt địa chỉ</i>\n\n` +
+        (order.subtotal >= FREESHIP_TU
+            ? `🚚 <i>Đơn từ 200.000đ: miễn phí giao nội thành Hà Nội, nơi khác báo phí khi chốt địa chỉ</i>\n\n`
+            : `🚚 <i>Phí ship báo sau khi chốt địa chỉ</i>\n\n`) +
         channelLine + `\n` +
         `⏰ <b>Thời gian:</b> ${order.createdAtText}`;
 }

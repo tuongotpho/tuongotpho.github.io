@@ -97,8 +97,8 @@ async function generateArticle() {
 function buildPrompt(topic, style, extraNotes) {
     const today = new Date().toLocaleDateString('vi-VN');
     return `Bạn là chuyên gia viết blog SEO cho website bán tương ớt "Tương Ớt Siêu Cay Bông Ớt".
-Sản phẩm: tương ớt nguyên chất 100% từ ớt tươi, KHÔNG tỏi, KHÔNG cà chua, không chất bảo quản, lên men tự nhiên với muối biển.
-SĐT: 0982 722 036. Địa chỉ: Số 8 phố 135 Núi Trúc, Giảng Võ, Hà Nội.
+Sản phẩm: CHỈ CÓ MỘT LOẠI tương ớt cay nguyên chất, thành phần đúng 3 thứ: ớt tươi, muối, nước. Lên men tự nhiên. KHÔNG tỏi, KHÔNG cà chua, KHÔNG chất bảo quản. Không chia "siêu cay" / "truyền thống". Chai 350ml giá chuẩn 35.000đ (giá giới thiệu 30.000đ), chai 500ml giá chuẩn 50.000đ (giá giới thiệu 45.000đ), can từ 5 lít 60.000đ/lít. Đơn từ 200.000đ miễn phí giao nội thành Hà Nội. KHÔNG bịa số liệu, số khách, lời khen hay công dụng chữa bệnh. Không dùng emoji.
+SĐT: 0982 722 036. Địa chỉ: Số 8, ngõ 135 Núi Trúc, Giảng Võ, Hà Nội.
 
 Hãy viết một bài blog HOÀN CHỈNH về chủ đề: "${topic}"
 Phong cách: ${style}

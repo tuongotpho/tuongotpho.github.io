@@ -26,10 +26,8 @@ if (tgApp) {
 }
 
 document.addEventListener('DOMContentLoaded', function () {
-    initScrollEffects();
     initSmoothScroll();
     initNavToggle();
-    animateOnLoad();
 });
 
 // Nut 3 gach tren dien thoai.
@@ -60,40 +58,6 @@ function initNavToggle() {
     });
 }
 
-function initScrollEffects() {
-    const header = document.querySelector('.header');
-    const scrollIndicator = document.querySelector('.scroll-indicator');
-
-    // Trang gallery va cac bai blog KHONG co 2 phan tu nay.
-    // Thieu kiem tra null la moi lan khach cuon chuot lai no mot loi JS.
-    if (!header && !scrollIndicator) return;
-
-    window.addEventListener('scroll', function () {
-        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-
-        if (header) {
-            if (scrollTop > 100) {
-                header.style.background = 'rgba(139, 0, 0, 0.98)';
-                header.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
-            } else {
-                header.style.background = 'rgba(139, 0, 0, 0.95)';
-                header.style.boxShadow = 'none';
-            }
-        }
-
-        if (scrollIndicator) {
-            scrollIndicator.style.opacity = scrollTop > 200 ? '0' : '1';
-        }
-    });
-
-    if (scrollIndicator) {
-        scrollIndicator.addEventListener('click', function () {
-            const products = document.querySelector('#products');
-            if (products) products.scrollIntoView({ behavior: 'smooth' });
-        });
-    }
-}
-
 function initSmoothScroll() {
     document.querySelectorAll('.nav-link').forEach(link => {
         link.addEventListener('click', function (e) {
@@ -107,27 +71,6 @@ function initSmoothScroll() {
             }
         });
     });
-}
-
-function animateOnLoad() {
-    document.querySelectorAll('.product-card').forEach((card, i) => {
-        setTimeout(() => {
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-        }, i * 200);
-    });
-
-    document.querySelectorAll('.testimonial-card').forEach((card, i) => {
-        setTimeout(() => {
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-        }, i * 300 + 500);
-    });
-}
-
-function scrollToAbout() {
-    const about = document.querySelector('#about');
-    if (about) about.scrollIntoView({ behavior: 'smooth' });
 }
 
 function callNow() {
