@@ -1,5 +1,5 @@
 ---
-title: "7 Nhóm Người Không Nên Ăn Ớt - Ai Cần Kiêng Ớt? | Blog Tương Ớt Siêu Cay"
+title: "7 Nhóm Người Không Nên Ăn Ớt - Ai Cần Kiêng Ớt? | Bông Ớt"
 description: "Tìm hiểu 7 nhóm người không nên ăn ớt hoặc cần hạn chế: bệnh dạ dày, trĩ, phụ nữ mang thai, trẻ nhỏ... Lời khuyên từ chuyên gia y tế."
 keywords: "ai không nên ăn ớt, kiêng ớt, bệnh dạ dày ăn ớt, người bị trĩ ăn ớt, phụ nữ mang thai ăn ớt, trẻ em ăn ớt, ăn ớt có hại không, tác hại ăn ớt, nhóm người kiêng cay, ớt ảnh hưởng sức khỏe"
 ogTitle: "7 Nhóm Người Không Nên Ăn Ớt - Ai Cần Kiêng Ớt?"

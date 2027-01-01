@@ -1,5 +1,5 @@
 ---
-title: "Phân Biệt Tương Ớt Công Nghiệp và Tương Ớt Thủ Công Nguyên Chất | Blog Tương Ớt Siêu Cay"
+title: "Phân Biệt Tương Ớt Công Nghiệp và Tương Ớt Thủ Công Nguyên Chất | Bông Ớt"
 description: "So sánh chi tiết tương ớt công nghiệp và tương ớt thủ công nguyên chất. Tại sao tương ớt thủ công đắt hơn nhưng đáng giá hơn cho sức khỏe?"
 keywords: "tương ớt công nghiệp, tương ớt thủ công, tương ớt nguyên chất"
 ogTitle: "Phân Biệt Tương Ớt Công Nghiệp và Thủ Công"

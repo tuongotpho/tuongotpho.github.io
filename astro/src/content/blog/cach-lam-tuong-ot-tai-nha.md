@@ -1,5 +1,5 @@
 ---
-title: "Cách Làm Tương Ớt Tại Nhà - Công Thức Nguyên Chất Chuẩn Vị | Blog Tương Ớt Siêu Cay"
+title: "Cách Làm Tương Ớt Tại Nhà - Công Thức Nguyên Chất Chuẩn Vị | Bông Ớt"
 description: "Hướng dẫn chi tiết cách làm tương ớt nguyên chất tại nhà, không chất bảo quản. Công thức đơn giản, bảo quản được 6 tháng, cay thơm đậm đà."
 keywords: "cách làm tương ớt, tương ớt tự làm, công thức tương ớt, tương ớt nguyên chất, làm tương ớt tại nhà, tương ớt không chất bảo quản, tương ớt homemade"
 ogTitle: "Cách Làm Tương Ớt Tại Nhà - Công Thức Nguyên Chất Chuẩn Vị"
@@ -29,7 +29,6 @@ card:
   category: "Công thức"
   title: "Cách Làm Tương Ớt Tại Nhà - Công Thức Nguyên Chất"
   excerpt: "Hướng dẫn chi tiết cách làm tương ớt nguyên chất tại nhà, không chất bảo quản. Công thức đơn giản, bảo quản được 6 tháng..."
-  bg: ""
   icons: |-
     <i class="fas fa-mortar-pestle"></i>
     <i class="fas fa-pepper-hot floating-peppers"></i>

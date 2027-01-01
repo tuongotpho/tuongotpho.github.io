@@ -1,5 +1,5 @@
 ---
-title: "Ăn Ớt Có Giúp Giảm Cân Không? Sự Thật Về Capsaicin Và Đốt Mỡ | Blog Tương Ớt Siêu Cay"
+title: "Ăn Ớt Có Giúp Giảm Cân Không? Sự Thật Về Capsaicin Và Đốt Mỡ | Bông Ớt"
 description: "Khám phá sự thật về ăn ớt giảm cân. Capsaicin trong ớt có thực sự đốt mỡ? Nghiên cứu khoa học, cách ăn ớt đúng để hỗ trợ giảm cân an toàn."
 keywords: "ăn ớt giảm cân, capsaicin giảm cân, ớt đốt mỡ, ăn cay giảm mỡ bụng, tương ớt giảm cân, ớt tăng cường trao đổi chất, ăn ớt có béo không, lợi ích ăn ớt, ớt giảm cân như thế nào, thực phẩm đốt mỡ tự nhiên"
 ogTitle: "Ăn Ớt Có Giúp Giảm Cân Không? Sự Thật Về Capsaicin Và Đốt Mỡ"

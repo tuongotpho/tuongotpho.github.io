@@ -23,9 +23,11 @@ export async function getPosts() {
 // JSON-LD tu sinh cho bai moi khong khai bao schema
 export function defaultSchema(p: CollectionEntry<'blog'>) {
   const org = { '@type': 'Organization', name: 'Tương Ớt Siêu Cay' };
+  const publisher = { ...org, logo: { '@type': 'ImageObject', url: `${SITE}/images/new_logo.png` } };
   return [{
     '@context': 'https://schema.org', '@type': 'Article', headline: p.data.heading,
+    description: p.data.description, image: `${SITE}/images/og-image-tosc.jpeg`,
     author: org, datePublished: isoDate(p.data.date), dateModified: isoDate(p.data.updated ?? p.data.date),
-    publisher: org, mainEntityOfPage: postUrl(p.id),
+    publisher, mainEntityOfPage: postUrl(p.id),
   }];
 }

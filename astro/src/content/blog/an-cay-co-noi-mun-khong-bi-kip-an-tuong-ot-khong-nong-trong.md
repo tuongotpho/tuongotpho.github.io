@@ -1,5 +1,5 @@
 ---
-title: "Ăn Cay Có Nổi Mụn Không? Bí Kíp Ăn Tương Ớt Thả Ga Không Lo Nóng Trong | Blog Tương Ớt Siêu Cay"
+title: "Ăn Cay Có Nổi Mụn Không? Bí Kíp Ăn Tương Ớt Thả Ga Không Lo Nóng Trong | Bông Ớt"
 description: "Ăn cay có nổi mụn không? Khám phá sự thật oan uổng của ớt và bí kíp ăn tương ớt thả ga không lo nóng trong cùng Tương Ớt Siêu Cay Bông Ớt. Xem ngay!"
 keywords: "ăn cay có nổi mụn không, tương ớt siêu cay, tương ớt Bông Ớt, tương ớt không tỏi, tương ớt lên men tự nhiên, cách ăn cay không nổi mụn, nguyên nhân nổi mụn, tương ớt nguyên chất, tương ớt sạch, nóng trong người"
 ogTitle: "Ăn Cay Có Nổi Mụn Không? Bí Kíp Ăn Tương Ớt Thả Ga Không Lo Nóng Trong"
@@ -11,23 +11,13 @@ date: "2026-07-28"
 readTime: 5
 headerStyle: "background:linear-gradient(135deg,rgba(255, 69, 0, 0.2), rgba(255, 140, 0, 0.1));"
 related:
-  - slug: "cach-phan-biet-tuong-ot-nguyen-chat-va-tuong-ot-pha-tap"
+  - slug: "phan-biet-tuong-ot-cong-nghiep-va-thu-cong"
     icon: "fas fa-search"
-    title: "Cách phân biệt tương ớt nguyên chất và tương ớt pha tạp chỉ trong 3 giây"
-  - slug: "giam-can-bang-ot-co-hieu-qua-khong-su-that-tu-chuyen-gia"
+    title: "Phân Biệt Tương Ớt Công Nghiệp và Thủ Công"
+  - slug: "an-ot-co-giup-giam-can-khong"
     icon: "fas fa-weight"
-    title: "Giảm cân bằng ớt có hiệu quả không? Sự thật bất ngờ từ chất Capsaicin"
-bottomCta: |-
-  <section style="background:linear-gradient(135deg,rgba(220,53,69,0.2) 0%,rgba(255,107,107,0.1) 100%);padding:60px 20px;text-align:center;">
-  <div style="max-width:800px;margin:0 auto;">
-  <h2 style="color:#fff;font-size:2rem;margin-bottom:15px;"><i class="fas fa-fire"></i> Thử Ngay Tương Ớt Siêu Cay Nguyên Chất!</h2>
-  <p style="color:rgba(255,255,255,.7);margin-bottom:25px;">ớt tươi, lên men tự nhiên, không chất bảo quản</p>
-  <div style="display:flex;justify-content:center;gap:15px;flex-wrap:wrap;">
-  <button class="btn btn-primary" onclick="callNow()"><i class="fas fa-phone"></i> Gọi: 0982 722 036</button>
-  <button class="btn btn-zalo" onclick="contactZalo()"><i class="fas fa-comment-dots"></i> Chat Zalo</button>
-  </div>
-  </div>
-  </section>
+    title: "Ăn Ớt Có Giúp Giảm Cân Không? Sự Thật Về Capsaicin"
+bottomCta: "default"
 card:
   listOrder: 4
   category: "Sức khỏe"

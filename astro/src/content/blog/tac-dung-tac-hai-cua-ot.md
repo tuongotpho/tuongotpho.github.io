@@ -1,6 +1,6 @@
 ---
-title: "Tác Dụng và Tác Hại Của Ớt Đối Với Sức Khỏe Con Người | Blog Tương Ớt Siêu Cay"
-description: "Ớt không chỉ là gia vị mang lại vị cay hấp dẫn mà còn chứa nhiều dưỡng chất quan trọng. Tìm hiểu về lợi ích tuyệt vời và những lưu ý khi sử dụng ớt cho sức khỏe."
+title: "Tác Dụng và Tác Hại Của Ớt Đối Với Sức Khỏe Con Người | Bông Ớt"
+description: "Ớt không chỉ là gia vị cay hấp dẫn mà còn chứa nhiều dưỡng chất. Tìm hiểu lợi ích và những lưu ý khi dùng ớt cho sức khỏe."
 keywords: "tác dụng của ớt, tác hại của ớt, capsaicin, ớt và sức khỏe, ăn ớt có tốt không, lợi ích ăn cay, vitamin trong ớt, ớt giảm đau"
 ogTitle: "Tác Dụng và Tác Hại Của Ớt Đối Với Sức Khỏe Con Người"
 ogDescription: "Ớt không chỉ là gia vị mang lại vị cay hấp dẫn mà còn chứa nhiều dưỡng chất quan trọng cho sức khỏe."
@@ -24,7 +24,6 @@ bottomCta: "default"
 card:
   listOrder: 9
   excerpt: "Ớt không chỉ là gia vị mang lại vị cay hấp dẫn mà còn chứa nhiều dưỡng chất quan trọng. Tìm hiểu về những lợi ích tuyệt vời và cả những lưu ý khi sử dụng ớt..."
-  bg: ""
   icons: |-
     <i class="fas fa-heartbeat"></i>
     <i class="fas fa-pepper-hot floating-peppers"></i>

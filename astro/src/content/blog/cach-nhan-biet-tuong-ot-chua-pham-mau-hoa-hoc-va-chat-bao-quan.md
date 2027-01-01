@@ -1,5 +1,5 @@
 ---
-title: "Cách Nhận Biết Tương Ớt Chứa Phẩm Màu Hóa Học Và Chất Bảo Quản Độc Hại | Blog Tương Ớt Siêu Cay"
+title: "Cách Nhận Biết Tương Ớt Chứa Phẩm Màu Hóa Học Và Chất Bảo Quản Độc Hại | Bông Ớt"
 description: "Chuyên gia hướng dẫn cách nhận biết tương ớt chứa phẩm màu, chất bảo quản độc hại qua màu sắc, mùi vị. Lựa chọn tương ớt sạch, an toàn cho sức khỏe gia đình."
 keywords: "nhận biết tương ớt hóa học, tương ớt chứa phẩm màu, tương ớt không chất bảo quản, tương ớt Bông Ớt, tương ớt nguyên chất, tương ớt sạch, tương ớt lên men tự nhiên, phân biệt tương ớt bẩn"
 ogTitle: "Cách Nhận Biết Tương Ớt Chứa Phẩm Màu Hóa Học Và Chất Bảo Quản Độc Hại"

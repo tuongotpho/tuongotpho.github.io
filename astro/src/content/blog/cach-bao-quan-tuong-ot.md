@@ -1,5 +1,5 @@
 ---
-title: "Cách Bảo Quản Tương Ớt Đúng Cách - Giữ Nguyên Vị Cay | Blog Tương Ớt Siêu Cay"
+title: "Cách Bảo Quản Tương Ớt Đúng Cách - Giữ Nguyên Vị Cay | Bông Ớt"
 description: "Hướng dẫn chi tiết cách bảo quản tương ớt nguyên chất để giữ nguyên hương vị cay nồng. Phân biệt tương ớt có và không có chất bảo quản, mẹo bảo quản đúng cách."
 keywords: "cách bảo quản tương ớt, bảo quản tương ớt nguyên chất, giữ tương ớt tươi lâu, tương ớt không chất bảo quản, hạn sử dụng tương ớt, bảo quản tương ớt trong tủ lạnh"
 ogTitle: "Cách Bảo Quản Tương Ớt Đúng Cách - Giữ Nguyên Vị Cay"
