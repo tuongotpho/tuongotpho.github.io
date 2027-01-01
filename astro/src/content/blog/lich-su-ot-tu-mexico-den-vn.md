@@ -12,7 +12,6 @@ subtitle: "Khám phá hành trình vạn dặm của quả ớt chinh phục tâ
 breadcrumb: "Lịch sử quả ớt"
 date: "2026-05-12"
 readTime: 8
-headerStyle: "background: linear-gradient(135deg, rgba(220,53,69,0.2) 0%, rgba(255,107,107,0.1) 100%);"
 related:
   - slug: "an-ot-co-giup-giam-can-khong"
     icon: "fas fa-weight"
@@ -23,7 +22,6 @@ related:
   - slug: "cac-loai-ot-cay-nhat-the-gioi"
     icon: "fas fa-globe-asia"
     title: "Các Loại Ớt Cay Nhất Thế Giới"
-bottomCta: "none"
 card:
   listOrder: 5
   category: "Văn hóa"
@@ -44,7 +42,7 @@ xa.
 Hành trình của ớt từ những vùng núi hoang sơ của Mexico đến khi trở thành "linh hồn" của bát nước chấm
 Việt Nam là một câu chuyện đầy thú vị về giao thoa văn hóa và thương mại toàn cầu.
 </p>
-<h2><i class="fas fa-map-marked-alt"></i> Nguồn Gốc Tại Mexico: 7.000 Năm Lịch Sử</h2>
+<h2>Nguồn Gốc Tại Mexico: 7.000 Năm Lịch Sử</h2>
 <p>
 Theo các nghiên cứu khảo cổ học, ớt có nguồn gốc từ vùng Trung và Nam Mỹ. Những hạt ớt cổ xưa nhất được
 tìm thấy trong các hang động ở thung lũng Tehuacán, Mexico, có niên đại từ khoảng <strong>7.000 năm
@@ -56,11 +54,11 @@ phẩm trong các nghi lễ tôn giáo. Họ tin rằng vị cay của ớt có 
 thể.
 </p>
 <div class="info-box success">
-<h4><i class="fas fa-info-circle"></i> Bạn có biết?</h4>
+<h3>Bạn có biết?</h3>
 <p>Trước khi ớt phổ biến, người châu Âu dùng <strong>hạt tiêu đen</strong> và <strong>gừng</strong> để
 tạo vị cay. Đó là lý do Columbus gọi ớt là "pepper" vì lầm tưởng nó có họ hàng với hạt tiêu.</p>
 </div>
-<h2><i class="fas fa-ship"></i> Cuộc Chinh Phục Thế Giới Của Quả Ớt</h2>
+<h2>Cuộc Chinh Phục Thế Giới Của Quả Ớt</h2>
 <p>
 Bắt đầu từ năm 1493, sau chuyến du hành của Christopher Columbus, quả ớt lần đầu tiên đặt chân đến Tây
 Ban Nha. Tuy nhiên, chính những <strong>thương nhân người Bồ Đào Nha</strong> mới là những người có công
@@ -97,7 +95,7 @@ lớn nhất trong việc đưa ớt đi khắp toàn cầu trong thế kỷ 16.
 </tr>
 </tbody>
 </table>
-<h2><i class="fas fa-star"></i> Ớt Du Nhập Vào Việt Nam Như Thế Nào?</h2>
+<h2>Ớt Du Nhập Vào Việt Nam Như Thế Nào?</h2>
 <p>
 Ớt được cho là đã xuất hiện tại Việt Nam vào khoảng <strong>thế kỷ 16 - 17</strong>, theo con đường tơ
 lụa trên biển. Các tàu buôn phương Tây khi cập cảng Hội An (Quảng Nam) hay Phố Hiến (Hưng Yên) đã mang
@@ -109,7 +107,7 @@ Với khí hậu nhiệt đới gió mùa đặc trưng, cây ớt nhanh chóng 
 nên vị cay nồng đặc trưng cho ẩm thực nơi đây.
 </p>
 <div class="info-box">
-<h4><i class="fas fa-pepper-hot"></i> Các giống ớt phổ biến tại Việt Nam</h4>
+<h3>Các giống ớt phổ biến tại Việt Nam</h3>
 <ul>
 <li><strong>Ớt hiểm (ớt xiêm):</strong> Quả nhỏ, rất cay, thơm nồng.</li>
 <li><strong>Ớt chỉ thiên:</strong> Quả hướng lên trời, độ cay mạnh.</li>
@@ -117,7 +115,7 @@ nên vị cay nồng đặc trưng cho ẩm thực nơi đây.
 <li><strong>Ớt chuông:</strong> Không cay, dùng làm rau củ.</li>
 </ul>
 </div>
-<h2><i class="fas fa-heart"></i> Tại Sao Người Việt Lại Nghiện Ăn Cay?</h2>
+<h2>Tại Sao Người Việt Lại Nghiện Ăn Cay?</h2>
 <p>
 Trong triết lý âm dương của ẩm thực Việt, ớt đóng vai trò cực kỳ quan trọng:
 </p>
@@ -130,11 +128,11 @@ các món nước như bún, phở, mì.</li>
 hóa.</li>
 </ul>
 <div class="info-box warning">
-<h4><i class="fas fa-exclamation-triangle"></i> Lưu ý</h4>
+<h3>Lưu ý</h3>
 <p>Dù có lịch sử lâu đời và nhiều lợi ích, việc tiêu thụ ớt cũng cần điều độ, đặc biệt với những người
 có vấn đề về dạ dày hoặc tiêu hóa.</p>
 </div>
-<h2><i class="fas fa-check-double"></i> Kết Luận</h2>
+<h2>Kết Luận</h2>
 <p>
 Từ một loại cây hoang dã ở Mexico, quả ớt đã vượt đại dương để trở thành một phần di sản ẩm thực Việt
 Nam. Sự hiện diện của ớt trong mỗi bữa ăn không chỉ là thói quen mà còn là minh chứng cho sự cởi mở và

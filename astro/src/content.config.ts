@@ -19,9 +19,9 @@ const blog = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     readTime: z.number().int().positive(),
-    headerStyle: z.string().optional(),
+    headerStyle: z.string().optional(),      // khong con dung tu 01/2027
     related: z.array(z.object({ slug: z.string(), icon: z.string(), title: z.string() })).default([]),
-    bottomCta: z.string().default('default'), // 'default' | 'none' | HTML rieng
+    bottomCta: z.string().optional(),       // khong con dung tu 01/2027 (giu de bai cu khong loi)
     card: z.object({
       listOrder: z.number().optional(),
       category: z.string().optional(),

@@ -50,11 +50,20 @@ for (const [key, spec] of Object.entries(PRODUCTS)) {
         `khong thay "${kieuVn}" hay "${kieuEn}" trong index.html`);
 }
 
+console.log('\n=== gia chuan (gach ngang) ===');
+for (const [key, spec] of Object.entries(PRODUCTS).filter(([, p]) => p.listPrice)) {
+    const g = spec.listPrice.toLocaleString('vi-VN');
+    for (const [ten, html] of [['trang chu', indexHtml], ['app.html', doc('app.html')], ['blog', doc('astro/src/components/OrderBox.astro')]]) {
+        check(`${ten} gach gia chuan ${key} = ${g}`, new RegExp('<s>' + g.replace('.', '\\.')).test(html), `khong thay <s>${g} trong ${ten}`);
+    }
+}
+
 console.log('\n=== JSON-LD (gia Google doc duoc) ===');
 const giaJsonLd = [...indexHtml.matchAll(/"price":\s*"(\d+)"/g)].map(m => Number(m[1]));
 check('co it nhat 1 gia trong JSON-LD', giaJsonLd.length > 0, 'khong co');
 // Hang ban theo buoc (vd can 5L) duoc phep ghi gia ca buoc: 5 x 60.000 = 300.000
-const giaHopLe = Object.values(PRODUCTS).flatMap(p => p.step > 1 ? [p.price, p.price * p.step] : [p.price]);
+// Gia gach ngang (listPrice) cung duoc phep nam trong JSON-LD
+const giaHopLe = Object.values(PRODUCTS).flatMap(p => [p.price, p.price * p.step, p.listPrice].filter(Boolean));
 for (const g of giaJsonLd) {
     check(`gia ${g} co trong bang gia`, giaHopLe.includes(g),
         `JSON-LD ghi ${g}, bang gia chi co ${giaHopLe.join(', ')}`);

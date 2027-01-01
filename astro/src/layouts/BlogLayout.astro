@@ -46,67 +46,59 @@ const GA = 'G-536YB7K3WV';
   <link rel="canonical" href={p.canonical}>
   <link rel="stylesheet" href="../styles.min.css">
   <link rel="stylesheet" href="blog.min.css">
-  <link rel="icon" href={LOGO} type="image/png">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="icon" href="../images/web/logo-192.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
   <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA}`}></script>
   <script is:inline>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-536YB7K3WV');</script>
   {schema.map((s) => <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body class="blog-page">
   <header class="header">
-    <nav class="navbar">
-      <div class="nav-brand"><a href="../index.html" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px;"><i class="fas fa-pepper-hot"></i><span>Tương Ớt Siêu Cay</span></a></div>
-      <div class="nav-menu" id="navMenu">
-        <a href="../index.html#home" class="nav-link">Trang Chủ</a>
-        <a href="../index.html#products" class="nav-link">Sản Phẩm</a>
-        <a href="../index.html#about" class="nav-link">Giới Thiệu</a>
-        <a href="../index.html#faq" class="nav-link">Hỏi Đáp</a>
-        <a href="../gallery.html" class="nav-link">Bộ Sưu Tập</a>
-        <a href="index.html" class="nav-link active">Blog</a>
-        <a href="../index.html#contact" class="nav-link">Liên Hệ</a>
-      </div>
-      <div class="nav-actions">
-        <a href="../app.html" class="nav-link-cta"><i class="fas fa-shopping-bag"></i> Đặt Mua</a>
-        <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="navMenu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </nav>
-  </header>
+        <nav class="navbar" aria-label="Menu chính">
+            <a class="nav-brand" href="../index.html"><img src="../images/web/logo-192.png" width="44" height="44" alt=""><span>Tương ớt Bông Ớt</span></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="../index.html#products" class="nav-link">Giá bán</a>
+                <a href="../index.html#about" class="nav-link">Thành phần</a>
+                <a href="../index.html#faq" class="nav-link">Hỏi đáp</a>
+                <a href="../gallery.html" class="nav-link">Ảnh</a>
+                <a href="index.html" class="nav-link active">Blog</a>
+                <a href="../index.html#contact" class="nav-link">Địa chỉ</a>
+            </div>
+            <div class="nav-actions">
+                <a href="../app.html" class="btn btn-primary btn-nho">Đặt hàng</a>
+                <button type="button" class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
 
   <slot />
 
   <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-section">
-          <div class="footer-brand"><i class="fas fa-pepper-hot"></i><span>Tương Ớt Siêu Cay</span></div>
-          <p class="footer-description">Mang đến những sản phẩm tương ớt chất lượng cao với vị cay thuần khiết từ thiên nhiên.</p>
+        <div class="container footer-content">
+            <div>
+                <p class="footer-brand">Tương ớt Bông Ớt</p>
+                <p>Số 8, ngõ 135 Núi Trúc, Giảng Võ, Hà Nội<br>Mở cửa 7:00 đến 22:00 hằng ngày</p>
+                <p><a href="tel:0982722036">0982.722.036</a><br><a href="mailto:vietthanh228@gmail.com">vietthanh228@gmail.com</a></p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="../app.html">Đặt hàng</a></li>
+                <li><a href="../gallery.html">Ảnh</a></li>
+                <li><a href="index.html">Blog về ớt</a></li>
+                <li><a href="cach-bao-quan-tuong-ot.html">Cách bảo quản</a></li>
+                <li><a href="7-nhom-nguoi-khong-nen-an-ot.html">Ai không nên ăn ớt</a></li>
+            </ul>
+            <ul class="footer-links">
+                <li><a href="https://www.facebook.com/tuongotcaynguyenchatbongot" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://www.tiktok.com/@thanh8787" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://www.instagram.com/thanh.leviet/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://zalo.me/0982722036" target="_blank" rel="noopener">Zalo</a></li>
+                <li><a href="https://t.me/khachtuongot_bot" target="_blank" rel="noopener">Telegram</a></li>
+            </ul>
         </div>
-        <div class="footer-section">
-          <h4 class="footer-title">Liên Kết Nhanh</h4>
-          <ul class="footer-links">
-            <li><a href="../index.html">Trang Chủ</a></li>
-            <li><a href="../index.html#products">Sản Phẩm</a></li>
-            <li><a href="index.html">Blog</a></li>
-            <li><a href="../gallery.html">Bộ Sưu Tập</a></li>
-            <li><a href="../index.html#contact">Liên Hệ</a></li>
-          </ul>
-        </div>
-        <div class="footer-section">
-          <h4 class="footer-title">Liên Hệ</h4>
-          <ul class="footer-links">
-            <li><i class="fas fa-phone"></i> 0982 722 036</li>
-            <li><i class="fas fa-envelope"></i> vietthanh228@gmail.com</li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2011 Tương Ớt Siêu Cay nguyên chất Bông Ớt. Tất cả quyền được bảo lưu.</p>
-      </div>
-    </div>
-  </footer>
+        <p class="container footer-bottom">© 2011 Tương ớt siêu cay nguyên chất Bông Ớt</p>
+    </footer>
 
   <script is:inline src="../script.min.js"></script>
   <script is:inline src="blog.min.js"></script>

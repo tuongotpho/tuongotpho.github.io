@@ -6,23 +6,25 @@
 
 const PRODUCTS = {
     p350: {
-        name: 'Chai Siêu Cay 350ml',
-        price: 30000,
+        name: 'Tương ớt 350ml',
+        price: 30000,      // gia gioi thieu, la gia THU TIEN
+        listPrice: 35000,  // gia chuan, chi de hien gach ngang
         unit: 'chai',
         step: 1,
         min: 1,
         max: 200
     },
     p500: {
-        name: 'Chai Truyền Thống 500ml',
+        name: 'Tương ớt 500ml',
         price: 45000,
+        listPrice: 50000,
         unit: 'chai',
         step: 1,
         min: 1,
         max: 200
     },
     pBulk: {
-        name: 'Tương Ớt Bán Buôn (Can)',
+        name: 'Tương ớt can cho quán ăn',
         price: 60000,
         unit: 'Lít',
         step: 5,   // ban buon nhay theo can 5L

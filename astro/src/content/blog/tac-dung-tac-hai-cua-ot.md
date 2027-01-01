@@ -9,7 +9,6 @@ headingIcon: "fas fa-heartbeat"
 breadcrumb: "Tác dụng và tác hại của ớt"
 date: "2026-07-14"
 readTime: 8
-headerStyle: "background:linear-gradient(135deg,rgba(220,53,69,0.2) 0%, rgba(255,107,107,0.1) 100%);"
 related:
   - slug: "an-ot-co-giup-giam-can-khong"
     icon: "fas fa-weight"
@@ -20,7 +19,6 @@ related:
   - slug: "cac-loai-ot-cay-nhat-the-gioi"
     icon: "fas fa-fire-alt"
     title: "Top 10 Loại Ớt Cay Nhất Thế Giới"
-bottomCta: "default"
 card:
   listOrder: 9
   excerpt: "Ớt không chỉ là gia vị mang lại vị cay hấp dẫn mà còn chứa nhiều dưỡng chất quan trọng. Tìm hiểu về những lợi ích tuyệt vời và cả những lưu ý khi sử dụng ớt..."
@@ -35,7 +33,7 @@ schema:
 <p>Ớt không chỉ là gia vị quen thuộc trong bếp Việt mà còn là một "kho báu" dinh dưỡng ẩn giấu nhiều lợi ích
 sức khỏe đáng kinh ngạc. Tuy nhiên, ăn ớt cũng cần đúng cách để tránh những tác hại không mong muốn. Hãy
 cùng tìm hiểu chi tiết!</p>
-<h2><i class="fas fa-flask"></i> Thành Phần Dinh Dưỡng Trong Ớt</h2>
+<h2>Thành Phần Dinh Dưỡng Trong Ớt</h2>
 <p>Ớt chứa một hệ thống dưỡng chất phong phú, đặc biệt là <strong>capsaicin</strong> — hợp chất tạo nên vị
 cay đặc trưng và cũng là nguồn gốc của hầu hết các lợi ích sức khỏe.</p>
 <table class="article-table">
@@ -85,11 +83,11 @@ cay đặc trưng và cũng là nguồn gốc của hầu hết các lợi ích 
 </tbody>
 </table>
 <div class="info-box">
-<h4><i class="fas fa-info-circle"></i> Bạn có biết?</h4>
+<h3>Bạn có biết?</h3>
 <p>Ớt chứa nhiều vitamin C hơn cả cam! Một quả ớt đỏ trung bình cung cấp gấp 2 lần nhu cầu vitamin C
 hàng ngày.</p>
 </div>
-<h2><i class="fas fa-heart"></i> 7 Tác Dụng Tuyệt Vời Của Ớt</h2>
+<h2>7 Tác Dụng Tuyệt Vời Của Ớt</h2>
 <h3>1. Giảm Đau Tự Nhiên</h3>
 <p>Capsaicin trong ớt hoạt động như một chất giảm đau tự nhiên bằng cách ức chế chất P (substance P) — một
 neuropeptide truyền tín hiệu đau đến não. Đây là lý do capsaicin được sử dụng rộng rãi trong các loại
@@ -113,11 +111,11 @@ hòa gốc tự do, ngăn ngừa lão hóa tế bào và giảm nguy cơ ung th�
 <p>Khi ăn ớt, cơ thể giải phóng <strong>endorphin</strong> — hormone hạnh phúc tự nhiên. Đây chính là lý do
 nhiều người cảm thấy "nghiện" vị cay và sảng khoái sau khi ăn đồ cay.</p>
 <div class="info-box success">
-<h4><i class="fas fa-lightbulb"></i> Mẹo nhỏ</h4>
+<h3>Mẹo nhỏ</h3>
 <p>Thêm một chút ớt vào bữa sáng có thể giúp bạn cảm thấy no lâu hơn và giảm lượng calo nạp vào trong cả
 ngày.</p>
 </div>
-<h2><i class="fas fa-exclamation-triangle"></i> Tác Hại Và Lưu Ý Khi Ăn Ớt</h2>
+<h2>Tác Hại Và Lưu Ý Khi Ăn Ớt</h2>
 <h3>1. Kích Ứng Dạ Dày</h3>
 <p>Ăn quá nhiều ớt hoặc ăn ớt khi dạ dày trống có thể gây kích ứng niêm mạc dạ dày, dẫn đến đau bụng, ợ nóng
 và trong trường hợp nghiêm trọng có thể làm nặng thêm viêm loét dạ dày.</p>
@@ -131,11 +129,11 @@ người bị bệnh dạ dày, trĩ, phụ nữ mang thai ở giai đoạn đ�
 <p>Capsaicin có thể tương tác với một số loại thuốc, đặc biệt là thuốc chống đông máu và thuốc huyết áp. Nếu
 đang dùng thuốc, hãy tham khảo ý kiến bác sĩ về lượng ớt phù hợp.</p>
 <div class="info-box warning">
-<h4><i class="fas fa-exclamation-circle"></i> Cảnh báo</h4>
+<h3>Cảnh báo</h3>
 <p>Nếu bạn gặp các triệu chứng như đau bụng dữ dội, nôn mửa hoặc phản ứng dị ứng sau khi ăn ớt, hãy
 ngừng ăn ngay và tham khảo ý kiến bác sĩ.</p>
 </div>
-<h2><i class="fas fa-balance-scale"></i> Liều Lượng Ớt Khuyến Nghị</h2>
+<h2>Liều Lượng Ớt Khuyến Nghị</h2>
 <table class="article-table">
 <thead>
 <tr>
@@ -172,15 +170,15 @@ ngừng ăn ngay và tham khảo ý kiến bác sĩ.</p>
 </tr>
 </tbody>
 </table>
-<h2><i class="fas fa-pepper-hot"></i> Chọn Tương Ớt Chất Lượng Để An Tâm Thưởng Thức</h2>
+<h2>Chọn Tương Ớt Chất Lượng Để An Tâm Thưởng Thức</h2>
 <p>Để tận hưởng trọn vẹn lợi ích của ớt mà giảm thiểu tác hại, hãy chọn sản phẩm tương ớt chất lượng cao.
 <em>Tương Ớt Siêu Cay Bông Ớt</em> được làm từ ớt tươi, lên men tự nhiên với muối biển,
 <strong>KHÔNG tỏi, KHÔNG cà chua, KHÔNG chất bảo quản</strong> — giúp bạn kiểm soát lượng ớt nạp vào dễ
 dàng hơn so với ăn ớt tươi trực tiếp.</p>
 <p>Tìm hiểu thêm về <a href="cac-loai-ot-cay-nhat-the-gioi.html">các loại ớt cay nhất thế giới</a> hoặc <a href="mon-an-khong-the-thieu-tuong-ot.html">10 món ăn không thể thiếu tương ớt</a>. Liên hệ đặt
 hàng: <strong>0982 722 036</strong>!</p>
-<div style="background: #fff8e1; border-left: 5px solid #f0ad4e; padding: 18px 20px; border-radius: 10px; margin: 30px 0; font-size: 0.92rem; line-height: 1.6; color: #5c4813;">
-<strong>⚠️ Lưu ý:</strong> Bài viết mang tính chất tham khảo, tổng hợp từ các nguồn dinh dưỡng phổ thông.
+<div class="luu-y">
+<strong>Lưu ý:</strong> Bài viết mang tính chất tham khảo, tổng hợp từ các nguồn dinh dưỡng phổ thông.
 Tương ớt là thực phẩm thông thường, <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>.
 Nếu bạn có bệnh lý dạ dày, tiêu hoá hoặc đang trong quá trình điều trị, hãy hỏi ý kiến bác sĩ trước khi ăn cay.
 </div>

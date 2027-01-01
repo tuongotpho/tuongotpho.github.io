@@ -10,7 +10,6 @@ subtitle: "Hiểu đúng để chọn đúng - Vì sức khỏe gia đình bạn
 breadcrumb: "Phân biệt tương ớt"
 date: "2026-06-16"
 readTime: 7
-headerStyle: "background: linear-gradient(135deg, rgba(156,39,176,0.2) 0%, rgba(103,58,183,0.15) 100%);"
 related:
   - slug: "cach-bao-quan-tuong-ot"
     icon: "fas fa-snowflake"
@@ -18,23 +17,6 @@ related:
   - slug: "tac-dung-tac-hai-cua-ot"
     icon: "fas fa-heartbeat"
     title: "Tác Dụng và Tác Hại Của Ớt Với Sức Khỏe"
-bottomCta: |-
-  <section style="background: linear-gradient(135deg, rgba(156,39,176,0.2) 0%, rgba(103,58,183,0.15) 100%); padding: 60px 20px; text-align: center;">
-  <div style="max-width: 800px; margin: 0 auto;">
-  <h2 style="color: #fff; font-size: 2rem; margin-bottom: 15px;"><i class="fas fa-leaf"></i> Chọn Nguyên Chất
-  - Chọn Sức Khỏe!</h2>
-  <p style="color: rgba(255,255,255,0.7); margin-bottom: 25px;">Tương Ớt Siêu Cay Bông Ớt - tự nhiên, 0%
-  lo ngại</p>
-  <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-  <button class="btn btn-primary" onclick="callNow()">
-  <i class="fas fa-phone"></i> Gọi: 0982 722 036
-  </button>
-  <button class="btn btn-zalo" onclick="contactZalo()">
-  <i class="fas fa-comment-dots"></i> Chat Zalo
-  </button>
-  </div>
-  </div>
-  </section>
 card:
   listOrder: 14
   title: "Phân Biệt Tương Ớt Công Nghiệp và Thủ Công Nguyên Chất"
@@ -53,39 +35,39 @@ Trên thị trường hiện nay có hàng trăm loại tương ớt khác nhau,
 chục nghìn. Vậy <strong>sự khác biệt thực sự</strong> giữa <em>tương ớt công nghiệp</em> và <em>tương ớt
 thủ công nguyên chất</em> là gì? Bài viết này sẽ giúp bạn hiểu rõ!
 </p>
-<h2><i class="fas fa-industry"></i> Tương Ớt Công Nghiệp Là Gì?</h2>
+<h2>Tương Ớt Công Nghiệp Là Gì?</h2>
 <p>
 Tương ớt công nghiệp được sản xuất hàng loạt trong các nhà máy với quy trình tự động hóa. Đặc điểm:
 </p>
 <ul>
-<li><i class="fas fa-building" style="color: #6c757d;"></i> Sản xuất số lượng lớn, giá thành rẻ</li>
-<li><i class="fas fa-flask" style="color: #6c757d;"></i> Sử dụng chất bảo quản để kéo dài thời hạn</li>
-<li><i class="fas fa-palette" style="color: #6c757d;"></i> Thêm màu nhân tạo để màu sắc đẹp mắt</li>
-<li><i class="fas fa-apple-whole" style="color: #6c757d;"></i> Thường pha loãng với cà chua, tỏi, tinh
+<li>Sản xuất số lượng lớn, giá thành rẻ</li>
+<li>Sử dụng chất bảo quản để kéo dài thời hạn</li>
+<li>Thêm màu nhân tạo để màu sắc đẹp mắt</li>
+<li>Thường pha loãng với cà chua, tỏi, tinh
 bột</li>
-<li><i class="fas fa-cookie" style="color: #6c757d;"></i> Có thể chứa đường, chất điều vị (bột ngọt)
+<li>Có thể chứa đường, chất điều vị (bột ngọt)
 </li>
 </ul>
-<h2><i class="fas fa-hand-holding-heart"></i> Tương Ớt Thủ Công Nguyên Chất Là Gì?</h2>
+<h2>Tương Ớt Thủ Công Nguyên Chất Là Gì?</h2>
 <p>
 Tương ớt thủ công được làm theo phương pháp truyền thống, thường là quy mô nhỏ hoặc hộ gia đình. Đặc
 điểm:
 </p>
 <ul>
-<li><i class="fas fa-seedling" style="color: #28a745;"></i> Nguyên liệu tự nhiên, ớt tươi chọn lọc
+<li>Nguyên liệu tự nhiên, ớt tươi chọn lọc
 </li>
-<li><i class="fas fa-leaf" style="color: #28a745;"></i> Không chất bảo quản, không màu nhân tạo</li>
-<li><i class="fas fa-clock" style="color: #28a745;"></i> Lên men tự nhiên, mất nhiều thời gian</li>
-<li><i class="fas fa-pepper-hot" style="color: #28a745;"></i> Vị cay thuần khiết, không pha trộn</li>
-<li><i class="fas fa-heart" style="color: #28a745;"></i> Thành phần đơn giản, phù hợp mọi lứa tuổi</li>
+<li>Không chất bảo quản, không màu nhân tạo</li>
+<li>Lên men tự nhiên, mất nhiều thời gian</li>
+<li>Vị cay thuần khiết, không pha trộn</li>
+<li>Thành phần đơn giản, phù hợp mọi lứa tuổi</li>
 </ul>
-<h2><i class="fas fa-table"></i> Bảng So Sánh Chi Tiết</h2>
+<h2>Bảng So Sánh Chi Tiết</h2>
 <table class="article-table">
 <thead>
 <tr>
-<th><i class="fas fa-list"></i> Tiêu chí</th>
-<th><i class="fas fa-industry"></i> Công nghiệp</th>
-<th><i class="fas fa-hand-sparkles"></i> Thủ công nguyên chất</th>
+<th>Tiêu chí</th>
+<th>Công nghiệp</th>
+<th>Thủ công nguyên chất</th>
 </tr>
 </thead>
 <tbody>
@@ -131,164 +113,112 @@ Tương ớt thủ công được làm theo phương pháp truyền thống, th�
 </tr>
 </tbody>
 </table>
-<h2><i class="fas fa-question-circle"></i> Tại Sao Tương Ớt Thủ Công Đắt Hơn?</h2>
+<h2>Tại Sao Tương Ớt Thủ Công Đắt Hơn?</h2>
 <div class="chili-types">
 <div class="chili-type-card">
-<div class="chili-type-header" style="background: linear-gradient(135deg, #e91e63, #f48fb1);">
-<i class="fas fa-carrot"></i>
-<h4>1. Nguyên liệu cao cấp</h4>
+<div class="chili-type-header">
+<h3>1. Nguyên liệu cao cấp</h3>
 </div>
 <div class="chili-type-body">
 <p>Ớt tươi chọn lọc kỹ càng, không dập nát, không sâu bệnh. Chỉ <strong>ớt tươi</strong> -
 không pha loãng bằng cà chua hay tinh bột như sản phẩm công nghiệp.</p>
 <div class="chili-origin">
-<i class="fas fa-check-circle" style="color: #28a745;"></i>
 <span>Chi phí nguyên liệu cao gấp 3-5 lần</span>
 </div>
 </div>
 </div>
 <div class="chili-type-card">
-<div class="chili-type-header" style="background: linear-gradient(135deg, #9c27b0, #ce93d8);">
-<i class="fas fa-hourglass-half"></i>
-<h4>2. Thời gian lên men</h4>
+<div class="chili-type-header">
+<h3>2. Thời gian lên men</h3>
 </div>
 <div class="chili-type-body">
 <p>Quá trình <strong>lên men tự nhiên</strong> mất từ 2-4 tuần, so với sản xuất công nghiệp chỉ
 mất vài giờ. Lên men giúp ớt phát triển hương vị đặc trưng và dễ tiêu hóa hơn.</p>
 <div class="chili-origin">
-<i class="fas fa-clock"></i>
 <span>Lên men 14-30 ngày</span>
 </div>
 </div>
 </div>
 <div class="chili-type-card">
-<div class="chili-type-header" style="background: linear-gradient(135deg, #673ab7, #b39ddb);">
-<i class="fas fa-hands"></i>
-<h4>3. Quy trình thủ công</h4>
+<div class="chili-type-header">
+<h3>3. Quy trình thủ công</h3>
 </div>
 <div class="chili-type-body">
 <p>Từ khâu chọn ớt, rửa, xay, lên men đến đóng chai đều được làm <strong>thủ công tỉ
 mỉ</strong>. Mỗi mẻ sản xuất đều được giám sát chất lượng.</p>
 <div class="chili-origin">
-<i class="fas fa-user-check"></i>
 <span>Kiểm soát chất lượng từng mẻ</span>
 </div>
 </div>
 </div>
 <div class="chili-type-card">
-<div class="chili-type-header" style="background: linear-gradient(135deg, #3f51b5, #9fa8da);">
-<i class="fas fa-ban"></i>
-<h4>4. Không phụ gia</h4>
+<div class="chili-type-header">
+<h3>4. Không phụ gia</h3>
 </div>
 <div class="chili-type-body">
 <p>Không sử dụng <strong>chất bảo quản, màu nhân tạo, chất điều vị</strong>. Chỉ có ớt + muối
 biển = tương ớt nguyên chất. Đơn giản nhưng đắt giá!</p>
 <div class="chili-origin">
-<i class="fas fa-shield-alt"></i>
 <span>Thành phần đơn giản, ghi rõ trên nhãn</span>
 </div>
 </div>
 </div>
 </div>
-<h2><i class="fas fa-eye"></i> Cách Nhận Biết Tương Ớt Nguyên Chất</h2>
+<h2>Cách Nhận Biết Tương Ớt Nguyên Chất</h2>
 <div class="info-box">
-<h4><i class="fas fa-search"></i> Dấu hiệu nhận biết</h4>
+<h3>Dấu hiệu nhận biết</h3>
 <ol>
-<li><i class="fas fa-tint" style="color: #ff5733;"></i> <strong>Màu sắc tự nhiên</strong> - đỏ cam
+<li><strong>Màu sắc tự nhiên</strong> - đỏ cam
 hoặc đỏ thẫm, không quá đều màu</li>
-<li><i class="fas fa-water" style="color: #ff5733;"></i> <strong>Độ đặc vừa phải</strong> - không
+<li><strong>Độ đặc vừa phải</strong> - không
 quá loãng, không quá sệt như bột</li>
-<li><i class="fas fa-pepper-hot" style="color: #ff5733;"></i> <strong>Mùi cay nồng tự nhiên</strong>
+<li><strong>Mùi cay nồng tự nhiên</strong>
 - ngửi là biết ớt thật</li>
-<li><i class="fas fa-file-alt" style="color: #ff5733;"></i> <strong>Thành phần đơn giản</strong> -
+<li><strong>Thành phần đơn giản</strong> -
 chỉ gồm ớt, muối (có thể thêm tỏi tùy loại)</li>
-<li><i class="fas fa-calendar-xmark" style="color: #ff5733;"></i> <strong>Hạn sử dụng ngắn</strong>
+<li><strong>Hạn sử dụng ngắn</strong>
 - thường 6-12 tháng (không bảo quản)</li>
 </ol>
 </div>
 <div class="info-box warning">
-<h4><i class="fas fa-exclamation-triangle"></i> Cảnh báo tương ớt "giả" nguyên chất</h4>
+<h3>Cảnh báo tương ớt "giả" nguyên chất</h3>
 <p>
 Một số sản phẩm ghi "nguyên chất" nhưng thực tế vẫn chứa chất bảo quản hoặc pha trộn. Hãy
 <strong>đọc kỹ thành phần</strong> trước khi mua. Nếu thành phần dài hơn 3-4 thứ, khả năng cao không
 phải nguyên chất!
 </p>
 </div>
-<h2><i class="fas fa-heartbeat"></i> Ớt Tươi Và Capsaicin — Góc Nhìn Khoa Học</h2>
+<h2>Ớt Tươi Và Capsaicin — Góc Nhìn Khoa Học</h2>
 <p>Capsaicin — hoạt chất tạo vị cay trong ớt — là đề tài của khá nhiều nghiên cứu dinh dưỡng. Dưới đây là
 những hướng đã được ghi nhận, ở mức <em>quan sát khoa học</em> chứ không phải công dụng của sản phẩm:</p>
 <ul>
-<li><i class="fas fa-fire-alt" style="color: #dc3545;"></i> <strong>Trao đổi chất</strong> - một số
+<li><strong>Trao đổi chất</strong> - một số
 nghiên cứu ghi nhận capsaicin có liên quan đến việc tăng nhẹ mức tiêu hao năng lượng</li>
-<li><i class="fas fa-shield-virus" style="color: #28a745;"></i> <strong>Vitamin C</strong> - ớt tươi là
+<li><strong>Vitamin C</strong> - ớt tươi là
 một nguồn vitamin C trong bữa ăn</li>
-<li><i class="fas fa-brain" style="color: #9c27b0;"></i> <strong>Cảm giác khi ăn cay</strong> - vị cay
+<li><strong>Cảm giác khi ăn cay</strong> - vị cay
 kích thích cơ thể tiết endorphin, tạo cảm giác hưng phấn</li>
-<li><i class="fas fa-utensils" style="color: #ff9800;"></i> <strong>Thực phẩm lên men</strong> - lên men
+<li><strong>Thực phẩm lên men</strong> - lên men
 tự nhiên là phương pháp chế biến truyền thống, không dùng chất bảo quản</li>
 </ul>
-<h2><i class="fas fa-star"></i> Tương Ớt Siêu Cay Bông Ớt - Lựa Chọn Của Người Sành Ăn</h2>
-<div class="info-box success">
-<h4><i class="fas fa-medal"></i> Cách chúng tôi làm</h4>
-<p>
-<strong>Tương Ớt Siêu Cay Bông Ớt</strong> được sản xuất theo phương pháp truyền thống với những
-tiêu chuẩn khắt khe:
-</p>
-<ul style="margin-top: 15px;">
-<li><i class="fas fa-check-double" style="color: #28a745;"></i> <strong>ớt tươi nguyên
-chất</strong> - không trộn cà chua, không trộn tỏi</li>
-<li><i class="fas fa-check-double" style="color: #28a745;"></i> <strong>Lên men tự nhiên</strong>
-với muối biển tinh khiết</li>
-<li><i class="fas fa-check-double" style="color: #28a745;"></i> <strong>Không chất bảo
-quản</strong>, không màu nhân tạo</li>
-<li><i class="fas fa-check-double" style="color: #28a745;"></i> <strong>Hơn 10 năm kinh
-nghiệm</strong> sản xuất</li>
-<li><i class="fas fa-check-double" style="color: #28a745;"></i> <strong>Được tin dùng</strong> bởi
-hàng trăm quán phở, bún, bánh mì</li>
-</ul>
-</div>
-<h2><i class="fas fa-tags"></i> Bảng Giá Sản Phẩm</h2>
+<h2>Tương ớt Bông Ớt làm thế nào</h2>
+<p>Shop Bông Ớt ở Hà Nội chỉ bán một loại tương ớt cay nguyên chất, gồm ớt tươi, muối và nước, ủ lên men thủ công. Không tỏi, không cà chua, không phẩm màu, không chất bảo quản.</p>
+<p>Shop làm tương từ năm 2011.</p>
+<h2>Bảng giá</h2>
 <table class="article-table">
 <thead>
-<tr>
-<th><i class="fas fa-box"></i> Sản phẩm</th>
-<th><i class="fas fa-pepper-hot"></i> Độ cay</th>
-<th><i class="fas fa-money-bill"></i> Giá</th>
-<th><i class="fas fa-users"></i> Phù hợp</th>
-</tr>
+<tr><th>Cỡ</th><th>Giá chuẩn</th><th>Giá giới thiệu</th></tr>
 </thead>
 <tbody>
-<tr>
-<td><strong>Tương Ớt Truyền Thống</strong></td>
-<td>★★★☆☆</td>
-<td>45.000đ</td>
-<td>Gia đình, mọi lứa tuổi</td>
-</tr>
-<tr>
-<td><strong>Tương Ớt Siêu Cay Đặc Biệt</strong></td>
-<td>★★★★★</td>
-<td>30.000đ</td>
-<td>Tín đồ cay, thử thách</td>
-</tr>
-<tr>
-<td><strong>Tương Ớt Bán Buôn</strong></td>
-<td>Theo yêu cầu</td>
-<td>Liên hệ</td>
-<td>Quán ăn, nhà hàng</td>
-</tr>
+<tr><td>Chai 350ml</td><td>35.000đ</td><td>30.000đ</td></tr>
+<tr><td>Chai 500ml</td><td>50.000đ</td><td>45.000đ</td></tr>
+<tr><td>Can cho quán ăn, từ 5 lít</td><td>60.000đ một lít</td><td>Không giảm</td></tr>
 </tbody>
 </table>
-<div class="info-box" style="background: linear-gradient(135deg, rgba(255,152,0,0.2), rgba(255,87,34,0.1)); border-color: #ff9800;">
-<h4><i class="fas fa-truck-fast"></i> Đặt hàng ngay!</h4>
-<p>
-📞 Hotline: <strong>0982 722 036</strong> (gọi/Zalo)<br>
-📍 Địa chỉ: Số 8 phố 135 Núi Trúc, Giảng Võ, Hà Nội<br>
-🚚 <strong>FREESHIP nội thành Hà Nội</strong> cho đơn từ 200.000đ<br>
-💬 Zalo: <a href="https://zalo.me/0982722036" style="color: #007bff;">Chat ngay để được tư vấn</a>
-</p>
-</div>
-<div style="background: #fff8e1; border-left: 5px solid #f0ad4e; padding: 18px 20px; border-radius: 10px; margin: 30px 0; font-size: 0.92rem; line-height: 1.6; color: #5c4813;">
-<strong>⚠️ Lưu ý:</strong> Bài viết mang tính chất tham khảo, tổng hợp từ các nguồn dinh dưỡng phổ thông.
+<p>Ba cỡ đựng cùng một thứ tương. Đơn từ 200.000đ miễn phí giao trong nội thành Hà Nội.</p>
+<p>Mua trực tiếp: Số 8, ngõ 135 Núi Trúc, Giảng Võ, Hà Nội. Gọi hoặc Zalo 0982 722 036.</p>
+<div class="luu-y">
+<strong>Lưu ý:</strong> Bài viết mang tính chất tham khảo, tổng hợp từ các nguồn dinh dưỡng phổ thông.
 Tương ớt là thực phẩm thông thường, <strong>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</strong>.
 Nếu bạn có bệnh lý dạ dày, tiêu hoá hoặc đang trong quá trình điều trị, hãy hỏi ý kiến bác sĩ trước khi ăn cay.
 </div>
