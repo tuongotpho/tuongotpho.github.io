@@ -1,5 +1,5 @@
 ---
-title: "Bí kíp chữa cay miệng và rát dạ dày ngay lập tức khi ăn ớt siêu cay | Blog Tương Ớt Siêu Cay"
+title: "Bí kíp chữa cay miệng và rát dạ dày ngay lập tức khi ăn ớt siêu cay | Bông Ớt"
 description: "Bị phỏng miệng, rát dạ dày vì lỡ ăn ớt quá cay? Khám phá ngay bí kíp chữa cay miệng tức thì từ người ăn cay lâu năm. Cứu nguy nhanh chóng, an toàn!"
 keywords: "chữa cay miệng, giảm rát dạ dày, mẹo chữa cay, hết cay miệng ngay lập tức, tương ớt siêu cay, tương ớt Bông Ớt, tương ớt nguyên chất, capsaicin, uống gì để hết cay, ăn ớt siêu cay"
 ogTitle: "Bí kíp chữa cay miệng và rát dạ dày ngay lập tức khi ăn ớt siêu cay"

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="H-1uGYQBFn_CIx4O_Q3IoRNPm06vMAwyE72Rwy6Dzlk">
-    <title>Bộ Sưu Tập Ảnh - Tương Ớt Siêu Cay Bông Ớt | Sản Phẩm & Món Ăn</title>
+    <title>Bộ Sưu Tập Ảnh Tương Ớt Siêu Cay Bông Ớt | Sản Phẩm</title>
     <meta name="description"
         content="Bộ sưu tập ảnh tương ớt siêu cay nguyên chất Bông Ớt. Xem ảnh sản phẩm thực tế, món ăn kèm tương ớt và quy trình sản xuất thủ công gia truyền Hà Nội.">
     <meta name="keywords" content="ảnh tương ớt, tương ớt nguyên chất, sản phẩm tương ớt, Bông Ớt, tương ớt siêu cay">
@@ -13,10 +13,46 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tuongotsieucay.web.app/gallery.html">
-    <meta property="og:title" content="Bộ Sưu Tập Ảnh - Tương Ớt Siêu Cay Bông Ớt">
+    <meta property="og:title" content="Bộ Sưu Tập Ảnh Tương Ớt Siêu Cay Bông Ớt | Sản Phẩm">
     <meta property="og:description"
         content="Xem ảnh sản phẩm thực tế, món ăn kèm tương ớt và quy trình sản xuất thủ công gia truyền Hà Nội.">
     <meta property="og:image" content="https://tuongotsieucay.web.app/images/og-image-tosc.jpeg">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bộ Sưu Tập Ảnh Tương Ớt Siêu Cay Bông Ớt | Sản Phẩm">
+    <meta name="twitter:description" content="Xem ảnh sản phẩm thực tế, món ăn kèm tương ớt và quy trình sản xuất thủ công gia truyền Hà Nội.">
+    <meta name="twitter:image" content="https://tuongotsieucay.web.app/images/og-image-tosc.jpeg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "Bộ Sưu Tập Ảnh Tương Ớt Siêu Cay Bông Ớt",
+      "description": "Bộ sưu tập ảnh tương ớt siêu cay nguyên chất Bông Ớt. Xem ảnh sản phẩm thực tế, món ăn kèm tương ớt và quy trình sản xuất thủ công gia truyền Hà Nội.",
+      "url": "https://tuongotsieucay.web.app/gallery.html",
+      "inLanguage": "vi"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://tuongotsieucay.web.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bộ sưu tập ảnh",
+          "item": "https://tuongotsieucay.web.app/gallery.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
     <link rel="canonical" href="https://tuongotsieucay.web.app/gallery.html">
     
     <!-- CSS & Favicon -->
@@ -310,7 +346,7 @@
                 <a href="index.html#about" class="nav-link">Giới Thiệu</a>
                 <a href="index.html#faq" class="nav-link">Hỏi Đáp</a>
                 <a href="gallery.html" class="nav-link active">Bộ Sưu Tập</a>
-                <a href="blog/index.html" class="nav-link">Blog</a>
+                <a href="blog/" class="nav-link">Blog</a>
                 <a href="index.html#contact" class="nav-link">Liên Hệ</a>
             </div>
             <div class="nav-actions">
@@ -606,7 +642,7 @@
                         <li><a href="index.html">Trang Chủ</a></li>
                         <li><a href="index.html#products">Sản Phẩm</a></li>
                         <li><a href="gallery.html">Bộ Sưu Tập</a></li>
-                        <li><a href="blog/index.html">Blog</a></li>
+                        <li><a href="blog/">Blog</a></li>
                         <li><a href="index.html#contact">Liên Hệ</a></li>
                     </ul>
                 </div>
@@ -628,7 +664,7 @@
     <div class="lightbox" id="lightbox">
         <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
         <button class="lightbox-nav lightbox-prev" onclick="navigateLightbox(-1)"><i class="fas fa-chevron-left"></i></button>
-        <img id="lightboxImg" src="" alt="">
+        <img id="lightboxImg" alt="">
         <button class="lightbox-nav lightbox-next" onclick="navigateLightbox(1)"><i class="fas fa-chevron-right"></i></button>
         <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
@@ -679,7 +715,9 @@
             if (!item) return;
             const img = item.querySelector('img');
             const caption = item.querySelector('.overlay h4');
-            document.getElementById('lightboxImg').src = img.src;
+            const lbImg = document.getElementById('lightboxImg');
+            lbImg.src = img.src;
+            lbImg.alt = img.alt || '';
             document.getElementById('lightboxCaption').textContent = caption ? caption.textContent : '';
             document.getElementById('lightbox').classList.add('active');
             document.body.style.overflow = 'hidden';

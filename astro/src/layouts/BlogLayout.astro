@@ -14,7 +14,13 @@ interface Props {
   schema: Record<string, unknown>[];
 }
 const p = Astro.props;
-const LOGO = 'https://cdn-icons-png.flaticon.com/512/5495/5495490.png';
+const LOGO = 'https://tuongotsieucay.web.app/images/new_logo.png';
+const OG_IMAGE = 'https://tuongotsieucay.web.app/images/og-image-tosc.jpeg';
+// Bo sung description / image / publisher.logo cho JSON-LD Article neu bai tu khai bao thieu
+const schema = p.schema.map((s) => s['@type'] === 'Article'
+  ? { ...s, description: s.description ?? p.description, image: s.image ?? OG_IMAGE,
+      publisher: { ...(s.publisher as object ?? {}), logo: { '@type': 'ImageObject', url: LOGO } } }
+  : s);
 const GA = 'G-536YB7K3WV';
 ---
 <!DOCTYPE html>
@@ -30,10 +36,13 @@ const GA = 'G-536YB7K3WV';
   <meta property="og:url" content={p.canonical}>
   <meta property="og:title" content={p.ogTitle}>
   <meta property="og:description" content={p.ogDescription}>
-  <meta property="og:image" content={LOGO}>
+  <meta property="og:image" content={OG_IMAGE}>
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
   <meta name="twitter:card" content="summary_large_image">
-  {p.twitterTitle && <meta name="twitter:title" content={p.twitterTitle}>}
-  {p.twitterDescription && <meta name="twitter:description" content={p.twitterDescription}>}
+  <meta name="twitter:title" content={p.twitterTitle ?? p.title}>
+  <meta name="twitter:description" content={p.twitterDescription ?? p.description}>
+  <meta name="twitter:image" content={OG_IMAGE}>
   <link rel="canonical" href={p.canonical}>
   <link rel="stylesheet" href="../styles.min.css">
   <link rel="stylesheet" href="blog.min.css">
@@ -42,7 +51,7 @@ const GA = 'G-536YB7K3WV';
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA}`}></script>
   <script is:inline>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-536YB7K3WV');</script>
-  {p.schema.map((s) => <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />)}
+  {schema.map((s) => <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body class="blog-page">
   <header class="header">
@@ -81,6 +90,7 @@ const GA = 'G-536YB7K3WV';
             <li><a href="../index.html">Trang Chủ</a></li>
             <li><a href="../index.html#products">Sản Phẩm</a></li>
             <li><a href="index.html">Blog</a></li>
+            <li><a href="../gallery.html">Bộ Sưu Tập</a></li>
             <li><a href="../index.html#contact">Liên Hệ</a></li>
           </ul>
         </div>

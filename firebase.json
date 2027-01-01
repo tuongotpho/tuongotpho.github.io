@@ -25,7 +25,15 @@
         "**/.*",
         "**/node_modules/**",
         "functions/**",
-        "astro/**"
+        "astro/**",
+        "docs/**",
+        "tools/**",
+        "**/*.md",
+        "fb-config.json",
+        "gsc-*.json",
+        "content_*.json",
+        "facebook-manager.js",
+        "gsc-manager.js"
       ],
       "rewrites": [
         {
@@ -46,7 +54,15 @@
         "**/.*",
         "**/node_modules/**",
         "functions/**",
-        "astro/**"
+        "astro/**",
+        "docs/**",
+        "tools/**",
+        "**/*.md",
+        "fb-config.json",
+        "gsc-*.json",
+        "content_*.json",
+        "facebook-manager.js",
+        "gsc-manager.js"
       ],
       "rewrites": [
         {

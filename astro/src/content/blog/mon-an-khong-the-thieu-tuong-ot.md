@@ -1,5 +1,5 @@
 ---
-title: "Top 10 Món Ăn Việt Nam Không Thể Thiếu Tương Ớt | Blog Tương Ớt Siêu Cay"
+title: "Top 10 Món Ăn Việt Nam Không Thể Thiếu Tương Ớt | Bông Ớt"
 description: "Khám phá 10 món ăn Việt Nam ngon nhất khi ăn kèm tương ớt: phở, bún bò, bánh mì, cơm tấm... Cách kết hợp tương ớt hoàn hảo cho từng món."
 keywords: "món ăn Việt Nam, phở, bún bò, bánh mì, tương ớt"
 ogTitle: "Top 10 Món Ăn Việt Nam Không Thể Thiếu Tương Ớt"

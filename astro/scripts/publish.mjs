@@ -9,8 +9,14 @@ const SITEMAP = path.resolve('../sitemap.xml');
 const SITEMAP_HOST = 'https://tuongotsieucay.web.app';
 
 const pages = fs.readdirSync(DIST).filter((f) => f.endsWith('.html'));
-for (const f of pages) fs.copyFileSync(path.join(DIST, f), path.join(BLOG, f));
-console.log(`Da chep ${pages.length} trang vao blog/`);
+const changed = []; // trang co noi dung khac ban cu (khong tinh trang moi)
+for (const f of pages) {
+  const dest = path.join(BLOG, f);
+  const src = path.join(DIST, f);
+  if (fs.existsSync(dest) && !fs.readFileSync(dest).equals(fs.readFileSync(src))) changed.push(f);
+  fs.copyFileSync(src, dest);
+}
+console.log(`Da chep ${pages.length} trang vao blog/ (${changed.length} trang doi noi dung)`);
 
 // Trang .html trong blog/ khong do Astro sinh ra (tru cong cu admin) = bai mo coi, can xoa tay
 const orphans = fs.readdirSync(BLOG).filter((f) => f.endsWith('.html') && f !== 'admin.html' && !pages.includes(f));
@@ -28,7 +34,20 @@ for (const f of pages.filter((f) => f !== 'index.html')) {
   xml = xml.replace('</urlset>', `${entry}${eol}</urlset>`);
   added.push(f);
 }
-if (added.length) {
+// Trang doi noi dung -> cap nhat lastmod trong sitemap (blog/index.html ung voi /blog/)
+const touched = [];
+for (const f of changed) {
+  const loc = f === 'index.html' ? `${SITEMAP_HOST}/blog/` : `${SITEMAP_HOST}/blog/${f}`;
+  const i = xml.indexOf(`<loc>${loc}</loc>`);
+  if (i < 0) continue;
+  const re = new RegExp('<lastmod>[^<]*</lastmod>', 'g');
+  re.lastIndex = i;
+  const m = re.exec(xml);
+  const next = m ? xml.slice(0, m.index) + `<lastmod>${today}</lastmod>` + xml.slice(m.index + m[0].length) : xml;
+  if (next !== xml) { xml = next; touched.push(f); }
+}
+if (touched.length) console.log(`Sitemap: cap nhat lastmod=${today} cho ${touched.length} trang`);
+if (added.length || touched.length) {
   fs.writeFileSync(SITEMAP, xml);
-  console.log(`Sitemap: them ${added.length} bai: ${added.join(', ')}`);
+  if (added.length) console.log(`Sitemap: them ${added.length} bai: ${added.join(', ')}`);
 } else console.log('Sitemap: da du bai.');

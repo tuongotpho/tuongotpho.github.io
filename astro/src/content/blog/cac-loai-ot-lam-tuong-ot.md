@@ -1,5 +1,5 @@
 ---
-title: "Các Loại Ớt Phổ Biến Nhất Để Làm Tương Ớt Ngon | Blog Tương Ớt Siêu Cay"
+title: "Các Loại Ớt Phổ Biến Nhất Để Làm Tương Ớt Ngon | Bông Ớt"
 description: "Tìm hiểu các loại ớt phổ biến nhất được sử dụng để làm tương ớt ngon. Bí quyết chọn ớt và đặc điểm của từng giống ớt Việt Nam."
 keywords: "ớt làm tương ớt, ớt hiểm, ớt sừng trâu, ớt chỉ thiên"
 ogTitle: "Các Loại Ớt Phổ Biến Để Làm Tương Ớt"

@@ -1,5 +1,5 @@
 ---
-title: "Lịch Sử Ớt: Hành Trình Từ Mexico Đến Việt Nam | Blog Tương Ớt Siêu Cay"
+title: "Lịch Sử Ớt: Hành Trình Từ Mexico Đến Việt Nam | Bông Ớt"
 description: "Khám phá lịch sử thú vị của quả ớt: Từ nguồn gốc Mexico 7000 năm trước đến hành trình vạn dặm chinh phục ẩm thực Việt Nam qua các thế kỷ."
 keywords: "lịch sử quả ớt, nguồn gốc ớt, hành trình quả ớt, ớt Mexico, ớt du nhập Việt Nam, văn hóa ăn cay, gia vị ớt, sự tích quả ớt, Columbus và ớt, ớt chỉ thiên Việt Nam"
 ogTitle: "Lịch Sử Ớt: Hành Trình Từ Mexico Đến Việt Nam"

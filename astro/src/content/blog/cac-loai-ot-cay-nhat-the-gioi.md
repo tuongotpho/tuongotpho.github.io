@@ -1,5 +1,5 @@
 ---
-title: "Top 10 Loại Ớt Cay Nhất Thế Giới - Bảng Xếp Hạng Scoville | Blog Tương Ớt Siêu Cay"
+title: "Top 10 Loại Ớt Cay Nhất Thế Giới - Bảng Xếp Hạng Scoville | Bông Ớt"
 description: "Khám phá top 10 loại ớt cay nhất thế giới với độ cay lên đến hàng triệu SHU. Từ Carolina Reaper đến Pepper X - bạn dám thử không?"
 keywords: "ớt cay nhất, Carolina Reaper, Pepper X, thang Scoville, ớt cay nhất thế giới"
 ogTitle: "Top 10 Loại Ớt Cay Nhất Thế Giới"

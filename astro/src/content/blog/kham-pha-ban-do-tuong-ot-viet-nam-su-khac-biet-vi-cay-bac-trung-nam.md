@@ -1,5 +1,5 @@
 ---
-title: "Khám phá bản đồ tương ớt Việt Nam: Sự khác biệt giữa vị cay Bắc - Trung - Nam | Blog Tương Ớt Siêu Cay"
+title: "Khám phá bản đồ tương ớt Việt Nam: Sự khác biệt giữa vị cay Bắc - Trung - Nam | Bông Ớt"
 description: "Khám phá bản đồ tương ớt Việt Nam: Tìm hiểu sự khác biệt vị cay đặc trưng ba miền Bắc - Trung - Nam và bí quyết chọn tương ớt nguyên chất cùng Bông Ớt."
 keywords: "tương ớt Việt Nam, vị cay 3 miền, tương ớt Bắc Trung Nam, tương ớt nguyên chất, tương ớt Bông Ớt, tương ớt lên men tự nhiên, tương ớt không tỏi, văn hóa ẩm thực"
 ogTitle: "Khám phá bản đồ tương ớt Việt Nam: Sự khác biệt giữa vị cay Bắc - Trung - Nam"
